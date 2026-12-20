@@ -13,6 +13,7 @@
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="손보경 | A&amp;R 포트폴리오">
   <link rel="icon" href="data:,">
+  <link rel="preload" href="https://hangeul.pstatic.net/hangeul_static/webfont/MaruBuri/MaruBuri-Regular.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="disc.js?v=11" as="script">
   <script>
     const palette = new URLSearchParams(location.search).get("palette");
@@ -25,6 +26,15 @@
   <script defer src="main.js?v=37"></script>
   <script defer src="disc.js?v=11"></script>
   <style>
+    @font-face {
+      font-family:"MaruBuri";
+      src:url("https://hangeul.pstatic.net/hangeul_static/webfont/MaruBuri/MaruBuri-Regular.woff2") format("woff2"),url("https://cdn.jsdelivr.net/gh/koreafonts/fonts@8c4173b46423c37ab346aa04498596aca064670b/MaruBuri/MaruBuri-Regular.woff2") format("woff2");
+      font-style:normal;
+      font-weight:400;
+      font-display:swap;
+      unicode-range:U+C190, U+BCF4, U+ACBD;
+    }
+    .portfolio .hero h1 .name[lang="ko"]{font-family:"MaruBuri","AppleMyungjo","Batang",serif;font-size-adjust:none;font-weight:400;font-synthesis:none}
     .book.remix-stack{background:linear-gradient(125deg,#26221e,#151515 45%,#322c36)}
     .remix-stack::before{content:"";position:absolute;inset:-12%;background:linear-gradient(100deg,#15151555,#1116),url("art/game-boy.webp") left center/48% auto no-repeat,url("art/what-it-sounds-like.webp") right center/53% auto no-repeat;filter:blur(28px);opacity:.59}
     .book.remix-stack img{position:absolute;inset:17% auto auto 3.5%;width:37.125%;height:auto;aspect-ratio:1;rotate:-9deg;box-shadow:0 .8em 1.8em #0007,0 0 0 1px #ffffff12}
