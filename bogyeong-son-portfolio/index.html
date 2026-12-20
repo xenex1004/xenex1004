@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ko" data-palette="rose">
+<html lang="ko" class="has-nav" data-palette="rose">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
@@ -20,9 +20,9 @@
       document.documentElement.dataset.palette = palette;
     }
   </script>
-  <link rel="stylesheet" href="style.css?v=28">
+  <link rel="stylesheet" href="style.css?v=37">
   <link rel="stylesheet" href="collection.css?v=31">
-  <script defer src="main.js?v=36"></script>
+  <script defer src="main.js?v=37"></script>
   <script defer src="disc.js?v=9"></script>
 </head>
 <body id="top" class="portfolio">
@@ -36,6 +36,19 @@
   </defs>
 </svg>
 <a class="skip" href="#about"><span class="ko">본문으로 이동</span><span class="en">Skip to profile</span></a>
+<nav class="section-nav" lang="en" aria-label="Portfolio">
+  <div class="wrap">
+    <a href="#about">About Me</a>
+    <a href="#resume">Resume</a>
+    <div id="section-more">
+      <a href="#skills">Skills</a>
+      <a href="#education">Education</a>
+      <a href="#experiences">Experiences</a>
+    </div>
+    <a href="#works">Projects<svg width="13" height="13" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M2 2l9.5 9.5M3 11.5h8.5V3" stroke="currentColor" stroke-width="1.4"/></svg></a>
+    <button type="button" aria-label="More sections" aria-expanded="false" aria-controls="section-more" hidden><span></span><span></span></button>
+  </div>
+</nav>
 <main>
   <div class="hero">
     <div class="wrap cover">

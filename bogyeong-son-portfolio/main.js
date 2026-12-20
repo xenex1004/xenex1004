@@ -104,3 +104,62 @@ if (document.documentElement.dataset.palette === 'rose') {
   }
   scheduleLight();
 }
+
+// Keep the three main destinations in reach on small screens.
+const sectionNav = $('.section-nav');
+if (sectionNav) {
+  const more = sectionNav.querySelector('button');
+  const extra = $('#section-more');
+  const projects = sectionNav.querySelector('a[href="#works"]');
+  const narrow = matchMedia('(max-width:660px)');
+  const links = [...sectionNav.querySelectorAll('a')];
+  const sections = links.map(link => document.getElementById(link.hash.slice(1)));
+  const expanded = () => more.getAttribute('aria-expanded') === 'true';
+  function closeMore() {
+    more.setAttribute('aria-expanded', 'false');
+  }
+  function layoutNav() {
+    closeMore();
+    more.hidden = !narrow.matches;
+    if (narrow.matches) more.after(extra);
+    else projects.before(extra);
+  }
+  layoutNav();
+  narrow.addEventListener('change', layoutNav);
+  more.addEventListener('click', () => more.setAttribute('aria-expanded', String(!expanded())));
+  document.addEventListener('click', event => {
+    if (expanded() && !more.contains(event.target)) closeMore();
+  });
+  sectionNav.addEventListener('focusout', event => {
+    if (event.relatedTarget && !sectionNav.contains(event.relatedTarget)) closeMore();
+  });
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && expanded()) {
+      closeMore();
+      more.focus();
+    }
+  });
+  let active = null, pending = false;
+  function highlightSection() {
+    pending = false;
+    const threshold = sectionNav.offsetHeight + 2;
+    let next = null;
+    sections.forEach((section, i) => {
+      if (section.getBoundingClientRect().top <= threshold) next = links[i];
+    });
+    if (Math.ceil(scrollY + innerHeight) >= document.documentElement.scrollHeight) next = projects;
+    if (active === next) return;
+    active?.removeAttribute('aria-current');
+    next?.setAttribute('aria-current', 'location');
+    active = next;
+  }
+  function updateNav() {
+    if (!pending) {
+      pending = true;
+      requestAnimationFrame(highlightSection);
+    }
+  }
+  for (const name of ['scroll','resize','pageshow']) window.addEventListener(name,updateNav,{passive:true});
+  if ('ResizeObserver' in window) new ResizeObserver(updateNav).observe($('main'));
+  highlightSection();
+}
