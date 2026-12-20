@@ -78,10 +78,10 @@ button{border:0;padding:0;background:none}
 
 /* Cover typography and the original colour studies. */
 .hero{position:relative;overflow:hidden;isolation:isolate;color:var(--title);background:var(--cover)}
-/* Feather both horizontal edges into the navigation and About Me. */
+/* Pearl highlight along the top, with a shaded lower edge above About Me. */
 [data-palette="rose"] .portfolio .hero {
   background:linear-gradient(180deg,
-    #100e0e73 0%, #17131442 7%, #221e2019 15%, #221e2006 22%, transparent 29%,
+    #fffdf6ba 0%, #fffdf57a 5%, #fffcf442 11%, #fffaf51c 18%, #fffaf506 25%, transparent 31%,
     transparent 70%, #1b191806 77%, #1715141f 85%, #11100f4f 93%, #0b0a0980 100%),
     var(--cover);
 }
