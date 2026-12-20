@@ -1,7 +1,7 @@
 (() => {
   'use strict';
   const tau = 2 * Math.PI;
-  const turnsPerCover = .75;
+  const turnsPerCover = .54;
   const reduce = matchMedia('(prefers-reduced-motion: reduce)');
   const still = document.querySelectorAll('.hero').length > 1;
 
@@ -25,7 +25,7 @@
       rose: [body,dark,flash,light,body,dark,flash,body,light,flash,dark,body,light,flash,dark,body],
       prism:[body,dark,glow,light,body,flash,light,glow,dark,body,flash,light,body,glow,dark,body]
     };
-    return { dark,body,flash,light,bands:bands[palette] };
+    return { palette,dark,body,flash,light,bands:bands[palette] };
   }
 
   // Rectify the tilted artwork once to make a round texture for both faces.
@@ -99,21 +99,152 @@
     return face;
   }
 
+  // Optical stack in disc coordinates. The data field, lead-in ring, hub
+  // and bevel are concentric, so a single map works on both sides.
+  function pressedDisc(size) {
+    const texture = document.createElement('canvas');
+    texture.width = texture.height = size;
+    const ctx = texture.getContext('2d');
+    const r = size / 2;
+    ctx.translate(r,r);
+    ctx.scale(r,r);
+    function stops(gradient,colors) {
+      for (const [at,color] of colors) gradient.addColorStop(at,color);
+      return gradient;
+    }
+    function conic(deg,colors) {
+      return stops(ctx.createConicGradient(deg * Math.PI/180,0,0),colors);
+    }
+    function radial(colors) {
+      return stops(ctx.createRadialGradient(0,0,0,0,0,1),colors);
+    }
+    function annulus(a,b,paint) {
+      ctx.fillStyle = paint;
+      ctx.beginPath();
+      ctx.arc(0,0,b,0,tau);
+      ctx.moveTo(a,0);
+      ctx.arc(0,0,a,0,tau);
+      ctx.fill('evenodd');
+    }
+    // Soft studio reflections with a few tighter spectral edges, not a rainbow wheel.
+    const metal = conic(-28,[
+      [0,'#e7f3ee'],[.042,'#9ab8b2'],[.085,'#657775'],[.107,'#948987'],
+      [.147,'#e2b3ba'],[.18,'#ffe6df'],[.197,'#fffdf4'],[.203,'#fff9dd'],
+      [.216,'#efdad1'],[.234,'#b5acb8'],[.26,'#b0ccd1'],[.304,'#e9f7f4'],
+      [.36,'#d4d6ce'],[.397,'#c59195'],[.433,'#755f60'],[.462,'#506361'],
+      [.48,'#8eb1ad'],[.50,'#eef9f3'],[.54,'#b8c9c5'],[.606,'#8f9695'],
+      [.66,'#ccbdc1'],[.69,'#ffe8eb'],[.703,'#ffffff'],[.725,'#ffe8dc'],
+      [.755,'#d09f9f'],[.8,'#685e63'],[.825,'#617775'],[.858,'#9ec3c0'],
+      [.886,'#d1e2dd'],[.928,'#fff8ef'],[.973,'#cec8c2'],[1,'#e7f3ee']
+    ]);
+    const mirror = conic(-38,[
+      [0,'#fffdfa'],[.07,'#847978'],[.12,'#514e51'],[.145,'#d0bdba'],
+      [.18,'#fff6ed'],[.205,'#fff'],[.25,'#a7c4bc'],[.3,'#5a706e'],
+      [.358,'#ebfffe'],[.393,'#fff'],[.403,'#6c5c64'],[.49,'#ada59f'],
+      [.52,'#53494e'],[.6,'#fff'],[.68,'#aca8a7'],[.73,'#edc6cc'],
+      [.76,'#605f61'],[.825,'#78a39e'],[.867,'#fff'],[.94,'#847379'],[1,'#fffdfa']
+    ]);
+    // The transparent injection-moulded outer lip and a silvered bevel.
+    annulus(.12,1,mirror);
+    annulus(.985,.998,'#fffaf455');
+    annulus(.979,.985,'#fcfffddc');
+    annulus(.974,.98,'#23160e7a');
+    annulus(.36,.975,metal);
+    annulus(.36,.975,radial([
+      [0,'#eee4e26b'],[.38,'#fcfffc52'],[.43,'#fff9f224'],
+      [.65,'#ffffff00'],[.83,'#f8e8db0c'],[.897,'#fff9ed25'],
+      [.935,'#f8fff51d'],[.972,'#21253110'],[1,'#377c8d0e']
+    ]));
+    // Very fine differences in the density of the recorded bands.
+    for (let k=0;k<147;k++) {
+      const a=.377+k*.004;
+      const opacity=.012+.022*(.5+.5*Math.cos(k*11.31));
+      annulus(a,a+.0019,k%3===1?'rgba(24,37,47,'+opacity+')':'rgba(255,255,246,'+opacity+')');
+    }
+    annulus(.95,.955,'#fff7eb42');
+    annulus(.955,.959,'#34232216');
+    annulus(.96,.965,'#ffffff43');
+    annulus(.371,.377,'#fffcf3cc');
+    annulus(.365,.371,'#1f182849');
+    annulus(.305,.363,mirror);
+    annulus(.306,.36,'#fff6ef32');
+    // Matrix marks cut into the inner metal, below the clear hub.
+    for (let i=0;i<264;i++) {
+      if ((i*11)%17<7 || i%88>53) continue;
+      const a=i*tau/264;
+      ctx.beginPath();
+      ctx.arc(0,0,.333,a,a+.003*(i%4+1));
+      ctx.lineWidth=.032;
+      ctx.strokeStyle='#1613155c';
+      ctx.stroke();
+    }
+    annulus(.125,.313,radial([
+      [0,'#c7c3bc'],[.125,'#686e6e'],[.132,'#fffdf5'],[.14,'#c2bdbb'],
+      [.157,'#eae1db'],[.219,'#eadfdb'],[.239,'#fcfbf2'],[.25,'#969593'],
+      [.258,'#978a89'],[.267,'#fff7ed'],[.28,'#d6d6d0'],[.288,'#565956'],
+      [.3,'#efece4'],[.312,'#f9f5e6']
+    ]));
+    annulus(.134,.307,conic(0,[
+      [0,'#efe9dc18'],[.08,'#fff8ec6d'],[.19,'#344b503e'],[.22,'#f8fffee0'],
+      [.29,'#fff4ef19'],[.37,'#eff8ed9c'],[.49,'#63565877'],[.5,'#fff7f78c'],
+      [.59,'#fffeeb99'],[.715,'#8695978a'],[.75,'#fffdf9bc'],[.83,'#fffff778'],
+      [.91,'#a4757e61'],[1,'#efe9dc18']
+    ]));
+    annulus(.298,.307,mirror);
+    annulus(.252,.266,mirror);
+    annulus(.254,.26,'#fffef0b0');
+    annulus(.228,.231,'#fffffbd0');
+    annulus(.148,.152,'#fafff6f0');
+    annulus(.122,.142,mirror);
+    annulus(.128,.134,'#ffffffab');
+    return texture;
+  }
+
+  // A second reflection moves across the tracks at a different rate to
+  // the base metal. Dispersion stays restricted to narrow fans of light.
+  function spectrum(size) {
+    const canvas=document.createElement('canvas');
+    canvas.width=canvas.height=size;
+    const ctx=canvas.getContext('2d');
+    const r=size/2;
+    const sheen=ctx.createConicGradient(.56,r,r);
+    const rays=[
+      [0,'#fefff800'],[.018,'#f6fff400'],[.055,'#bce8ef1d'],
+      [.069,'#8ff9ffbe'],[.081,'#91bbeac9'],[.098,'#dac2faff'],
+      [.112,'#ffa8cddb'],[.132,'#fffab5c9'],[.142,'#fffbe060'],
+      [.15,'#ffffff00'],[.23,'#ffffff00'],[.273,'#fbedfa36'],
+      [.289,'#ffdfe6b1'],[.294,'#fff1edeb'],[.304,'#ffefec70'],
+      [.33,'#ffffff00'],[.46,'#fff0ec00'],[.5,'#fefff800']
+    ];
+    for (const offset of [0,.5]) {
+      for (const [t,col] of rays) sheen.addColorStop(t+offset,col);
+    }
+    ctx.fillStyle=sheen;
+    ctx.fillRect(0,0,size,size);
+    ctx.globalCompositeOperation='destination-in';
+    const falloff=ctx.createRadialGradient(r,r,0,r,r,r);
+    for (const [t,col] of [[0,'#fff0'],[.365,'#fff0'],[.41,'#fff3'],[.83,'#ffff'],[.96,'#ffff'],[.975,'#fff0']]) falloff.addColorStop(t,col);
+    ctx.fillStyle=falloff;
+    ctx.fillRect(0,0,size,size);
+    return canvas;
+  }
+
   // Orthographic projection of an extruded annulus. Columns u and v follow
   // the disc, n points along its normal. Yaw is around the world vertical.
   function renderer(canvas, source, mat) {
     const g = canvas.getContext('2d');
     if (!g) return null;
-    const size = Math.max(2,Math.min(1254,Math.round(canvas.clientWidth*Math.max(2,devicePixelRatio))));
+    const size = Math.max(2,Math.min(1254,Math.round(canvas.clientWidth*Math.min(2.5,Math.max(1.7,devicePixelRatio)))));
     canvas.width = canvas.height = size;
-    g.imageSmoothingQuality = 'high';
-    const tex = master(source,size);
-    const face = coating(tex,mat);
-    const R = size*.492;
-    const cx = size/2, cy = size*.515;
+    g.imageSmoothingQuality = 'low';
+    const pearl = mat?.palette==='rose';
+    const face = pearl ? pressedDisc(size) : coating(master(source,size),mat);
+    const light = pearl ? spectrum(Math.min(840,size)) : null;
+    const R = size*.49;
+    const cx = size/2, cy = size*.508;
     const silver = mat?.light || '#d1e2f7';
     const edge = g.createLinearGradient(0,0,0,size);
-    const bands = [silver,mat?.body || '#718ab1','#fff',silver,mat?.dark || '#576684',mat?.flash || '#accef2','#fff',mat?.body||'#98bbdd',silver];
+    const bands = pearl ? ['#c1c1ba','#7b8885','#fffaf2','#ecaeb7','#fff8f2','#627570','#363238','#f4d8d9','#fff','#a3bcb6','#635558','#fff3ec','#d5c4bc'] : [silver,mat?.body || '#718ab1','#fff',silver,mat?.dark || '#576684',mat?.flash || '#accef2','#fff',mat?.body||'#98bbdd',silver];
     bands.forEach((color,i)=>edge.addColorStop(i/(bands.length-1),color));
     const grazing = 4 / Math.max(1,canvas.clientWidth);
     return function render(angle) {
@@ -170,6 +301,20 @@
       g.arc(0,0,hub,0,tau);
       g.clip('evenodd');
       const visibility = Math.min(1,width/grazing);
+      if (pearl) {
+        // The direction on the disc is the projection of a fixed studio light
+        // onto the u,v axes. The reflected image depends on viewing angle.
+        const reflection = Math.atan2(vx*.72-vy-.34*(.414942*s+.589224*c),ux*.72-uy-.34*.858065*s);
+        const turn = .25 + reflection * .65;
+        g.rotate(turn);
+        g.globalAlpha=visibility;
+        g.drawImage(face,-1,-1,2,2);
+        g.rotate(.5*Math.sin(2*angle+.06)+.07);
+        g.globalAlpha=visibility*(.51+.24*(1-width));
+        g.drawImage(light,-1,-1,2,2);
+        g.restore();
+        return;
+      }
       g.globalAlpha = visibility;
       g.drawImage(face,-1,-1,2,2);
       // A small moving band of reflected light, confined to the surface.
@@ -192,31 +337,57 @@
 
   function mount(hero) {
     const platter = hero.querySelector('.platter');
-    const source = platter.querySelector('.disc');
+    const source = platter.querySelector('img');
     const canvas = platter.querySelector('canvas');
     const shadow = hero.querySelector('.orb-shadow');
-    let draw = null, frame = 0, last = -1, height = 0, width = 0;
-    // Ease mouse-wheel steps without changing native scrolling or the final pose.
-    // Exponential damping follows the same curve at 60 Hz and 120 Hz.
-    let pose = null, previousTime = 0;
+    const mat = material(hero);
+    const pearl = mat?.palette === 'rose';
+    let draw, frame = 0, height = 1, width = 0, lastAngle = NaN;
+    let pose = 0, velocity = 0, previous = 0;
+    let entrance = !still && !reduce.matches && scrollY < 2;
+    let start = null;
+    const position = () => Math.min(1, Math.max(0, scrollY / height));
+    function schedule() {
+      if (!frame && !document.hidden) frame = requestAnimationFrame(paint);
+    }
     function paint(time) {
-      frame=0;
-      const staticView = still || reduce.matches;
-      const target = staticView ? 0 : Math.min(1,Math.max(0,scrollY/height));
-      if (pose === null || staticView || scrollY >= height || document.hidden) pose=target;
-      const elapsed = previousTime ? Math.min(48,time-previousTime) : 16;
-      pose += (target-pose) * -Math.expm1(-elapsed / 62);
-      if (Math.abs(target-pose) < .00027) {
-        pose=target;
-        previousTime=0;
+      frame = 0;
+      const fixed = still || reduce.matches;
+      const target = fixed ? 0 : position();
+      if (fixed || target >= 1) {
+        entrance = false;
+        velocity = previous = 0;
+        pose = target;
+      }
+      // Exact critically damped response to a wheel/trackpad step. A stopping
+      // gesture settles at its target without oscillation or scroll overrides.
+      const dt = previous ? Math.max(0,Math.min(64,time-previous)) : 1000/60;
+      const omega = 1/68;
+      const error = pose - target;
+      const impulse = velocity + omega * error;
+      const decay = Math.exp(-omega * dt);
+      pose = target + (error + impulse * dt) * decay;
+      velocity = (velocity - omega * impulse * dt) * decay;
+      if (Math.abs(target-pose) < .00023 && Math.abs(velocity) < .000004) {
+        velocity = previous = 0;
+        pose = target;
       } else {
-        previousTime=time;
+        previous = time;
         schedule();
       }
-      if (pose===last) return;
-      last=pose;
-      const angle=pose*tau*turnsPerCover;
-      shadow.style.transform = 'scaleX(' + (.3 + .85*Math.abs(.808*Math.cos(angle)-.303*Math.sin(angle))) + ')';
+      let angle = pose*tau*turnsPerCover;
+      if (entrance) {
+        start ??= time;
+        const t = Math.min(1,(time-start)/1120);
+        angle -= .155 * (1-t)**3;
+        if (t === 1) entrance = false;
+        else schedule();
+      }
+      if (angle === lastAngle) return;
+      lastAngle = angle;
+      const face = Math.abs(.808*Math.cos(angle) - .303*Math.sin(angle));
+      shadow.style.transform = 'scaleX(' + (.39 + .75*face) + ')';
+      shadow.style.opacity = (.45 + .58*face).toFixed(3);
       if (draw) {
         draw(angle);
         platter.classList.add('ready');
@@ -224,25 +395,30 @@
         platter.style.setProperty('--yaw',-angle+'rad');
       }
     }
-    function schedule() {
-      if (!frame) frame=requestAnimationFrame(paint);
-    }
     function prepare() {
-      height=Math.max(1,hero.offsetHeight);
-      if (source.complete && source.naturalWidth && (!draw || width!==canvas.clientWidth)) {
-        width=canvas.clientWidth;
-        try { draw=renderer(canvas,source,material(hero)); }
-        catch { draw=null; platter.classList.remove('ready'); }
+      height = Math.max(1,hero.offsetHeight);
+      const w = canvas.clientWidth;
+      if (w && (!draw || width!==w) && (pearl || source.naturalWidth)) {
+        width = w;
+        try { draw = renderer(canvas,source,mat); } catch { draw = null; }
       }
-      last=-1;
+      if (!draw) {
+        platter.classList.remove('ready');
+        if (!source.hasAttribute('src')) source.src = source.dataset.src;
+      }
+      lastAngle = NaN;
       schedule();
     }
-    function listen() {
-      pose=null;
-      previousTime=0;
+    function reset() {
+      previous = velocity = 0;
+      prepare();
+      pose = still || reduce.matches ? 0 : position();
+      if (pose > 0) entrance = false;
+    }
+    function preference() {
       window.removeEventListener('scroll',schedule);
       if (!still && !reduce.matches) window.addEventListener('scroll',schedule,{passive:true});
-      prepare();
+      reset();
     }
     if ('ResizeObserver' in window) {
       const observer = new ResizeObserver(prepare);
@@ -251,10 +427,17 @@
     } else window.addEventListener('resize',prepare);
     source.addEventListener('load',prepare,{once:true});
     if (!still) {
-      reduce.addEventListener('change',listen);
-      window.addEventListener('pageshow',prepare);
+      reduce.addEventListener('change',preference);
+      window.addEventListener('pageshow',e=>{if(e.persisted)reset()});
+      document.addEventListener('visibilitychange',()=>{
+        if (document.hidden) {
+          cancelAnimationFrame(frame);
+          frame = 0;
+          entrance = false;
+        } else reset();
+      });
     }
-    listen();
+    preference();
   }
   document.querySelectorAll('.hero').forEach(mount);
 })();

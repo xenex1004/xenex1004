@@ -78,6 +78,13 @@ button{border:0;padding:0;background:none}
 
 /* Cover typography and the original colour studies. */
 .hero{position:relative;overflow:hidden;isolation:isolate;color:var(--title);background:var(--cover)}
+/* Feather both horizontal edges into the navigation and About Me. */
+[data-palette="rose"] .portfolio .hero {
+  background:linear-gradient(180deg,
+    #100e0e73 0%, #17131442 7%, #221e2019 15%, #221e2006 22%, transparent 29%,
+    transparent 70%, #1b191806 77%, #1715141f 85%, #11100f4f 93%, #0b0a0980 100%),
+    var(--cover);
+}
 .hero:after{content:"";position:absolute;inset:0;background:url(grain.svg);opacity:.28;mix-blend-mode:soft-light;z-index:-1;pointer-events:none}
 .cover{position:relative;display:flex;align-items:center;min-height:clamp(460px,39vw,560px);padding-block:4.7rem}
 .intro{position:relative;z-index:2}
@@ -104,16 +111,17 @@ h1{display:flex;align-items:baseline;font-weight:900;letter-spacing:-.105em}
 
 /* The fine line in front of the platter is a separate arc. */
 .art{position:absolute;top:50%;right:.15%;width:50%;aspect-ratio:1;transform:translateY(-50%);pointer-events:none}
-.orb-shadow{position:absolute;inset:84.5% auto auto 19%;width:62%;height:6.1%;filter:blur(13px);border-radius:100%;background:radial-gradient(ellipse closest-side,#23160e77,transparent)}
-.platter{position:absolute;inset:7%;filter:drop-shadow(6px 15px 18px #2115212b)}
+.orb-shadow{position:absolute;inset:85.6% auto auto 20%;width:60%;height:5%;filter:blur(11px);border-radius:100%;background:radial-gradient(ellipse closest-side,#25192269,transparent)}
+.platter{position:absolute;inset:7%;filter:drop-shadow(4px 13px 16px #2115211f)}
 .arc{position:absolute;inset:0 auto 0 -15%;width:130%;height:100%;transform:rotate(-21deg);color:var(--ring);overflow:visible}
 .arc path{vector-effect:non-scaling-stroke;stroke-width:1;stroke-linecap:round}
-.arc-back path{stroke:currentColor;opacity:.49}
+.arc-back path{stroke:currentColor;opacity:.33}
 .disc,.fallback-disc,.record{position:absolute;inset:0;display:block;width:100%;height:100%}
 .record{visibility:hidden}
 .platter.ready .record{visibility:visible}
 .platter.ready .fallback-disc{visibility:hidden}
 .fallback-disc{transform-style:preserve-3d;transform:rotateY(var(--yaw,0deg))}
+.disc:not([src]){visibility:hidden}
 .disc{object-fit:contain;transform:rotate(-4deg);filter:grayscale(.92) sepia(.16)}
 .rim{position:absolute;top:8%;left:49.5%;width:1%;height:87%;border-radius:50%;background:linear-gradient(180deg,var(--disc-shade),#fff 22%,var(--disc-body) 45%,#fff 78%,var(--disc-flare));transform:rotateY(90deg)}
 .preview .platter{inset:8%}
@@ -362,6 +370,7 @@ dialog p span{font-size:1rem;color:var(--muted);font-weight:700;margin-left:.25r
   [data-palette="rose"] .portfolio .hero::before{
     content:"";position:absolute;inset:0;pointer-events:none;z-index:-1;
     background:#fffaf3;opacity:var(--veil,0);transition:opacity .16s ease-out;
+    mask-image:linear-gradient(transparent,#000 27% 70%,transparent);
   }
   [data-palette="rose"] #skills{--shade:#ead9d2;--lit:#fffcf8}
   [data-palette="rose"] #education{--shade:#c5d8d2;--lit:#f5faf8}
