@@ -31,7 +31,7 @@
       return;
     }
     const key = prefix + name;
-    if (fields.has(key) || !node.textContent.trim()) return;
+    if (fields.has(key) || (!node.textContent.trim() && !node.hasAttribute('data-edit-empty'))) return;
     const original = [...node.childNodes].map(n => n.nodeName==='BR'?'\n':n.textContent).join('');
     const value = published?.[key] ?? original;
     function render(text) {
