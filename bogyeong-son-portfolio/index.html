@@ -24,6 +24,13 @@
   <link rel="stylesheet" href="collection.css?v=31">
   <script defer src="main.js?v=37"></script>
   <script defer src="disc.js?v=9"></script>
+  <style>
+    .book.remix-stack{background:linear-gradient(125deg,#26221e,#151515 45%,#322c36)}
+    .remix-stack::before{content:"";position:absolute;inset:-12%;background:linear-gradient(100deg,#15151555,#1116),url("art/game-boy.webp") left center/48% auto no-repeat,url("art/what-it-sounds-like.webp") right center/53% auto no-repeat;filter:blur(28px);opacity:.59}
+    .book.remix-stack img{position:absolute;inset:17% auto auto 3.5%;width:37.125%;height:auto;aspect-ratio:1;rotate:-9deg;box-shadow:0 .8em 1.8em #0007,0 0 0 1px #ffffff12}
+    .book.remix-stack img:nth-child(2){left:29.75%;top:14%;width:40.5%;rotate:0deg;z-index:1}
+    .book.remix-stack img:last-child{left:auto;right:3.5%;rotate:9deg}
+  </style>
 </head>
 <body id="top" class="portfolio">
 <svg width="0" height="0" class="sprites" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
@@ -228,8 +235,12 @@
               <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg>
             </div>
           </a>
-          <a href="remix.html" class="feature" data-local>
-            <span class="book remix-art"><span class="sleeve cover-3" aria-hidden="true"></span></span>
+          <a href="remix.html?v=38" class="feature" data-local>
+            <span class="book remix-stack" aria-hidden="true">
+              <img src="art/game-boy.webp" alt="" loading="lazy" width="600" height="600">
+              <img src="art/go.webp" alt="" loading="lazy" width="600" height="600">
+              <img src="art/what-it-sounds-like.webp" alt="" loading="lazy" width="600" height="600">
+            </span>
             <div class="entry">
               <div><h3>Remixes</h3><p><span class="ko">K-POP 리믹스</span><span class="en" lang="en">K-pop remixes</span></p></div>
               <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg>

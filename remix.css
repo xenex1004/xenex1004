@@ -1,0 +1,86 @@
+html[data-palette].remix-page {
+  color-scheme:dark;
+  --paper:#111; --ink:#faf9f8; --muted:#b6b5b4;
+  --blue:#e8b6b9; --border:#ffffff26; --highlight:#6a3b42;
+}
+.remix-page body {background:var(--paper);color:var(--ink)}
+.remix-page footer {background:#191919}
+.remix-page .wrap {max-width:64rem}
+.remix-page .page-nav,.remix-page .bottom-nav {min-height:4.65rem}
+.remix-page .page-core {padding-block:clamp(1.65rem,3.4vw,2.6rem);animation:none}
+.remix-page h1 {font-size:clamp(2.55rem,5vw,4rem);letter-spacing:-.06em;margin:0 0 .55em -.045em}
+.track {
+  --art:clamp(8.6rem,14.25vw,10.5rem);
+  display:grid; align-items:center;
+  grid-template-columns:var(--art) auto minmax(0,1fr) auto;
+  grid-template-rows:auto auto;
+  grid-template-areas:"cover play info genre" "cover wave wave wave";
+  gap:1rem; padding-block:clamp(1.25rem,2.2vw,1.8rem);
+}
+.track:first-of-type {padding-top:0}
+.track:last-child {padding-bottom:0}
+.track + .track {border-top:1px solid var(--border)}
+.track .artwork {grid-area:cover;width:100%;height:auto;aspect-ratio:1;display:block;border-radius:5px;object-fit:cover}
+.track .credit {grid-area:info;min-width:0}
+.credit .artist {color:var(--muted);font-size:clamp(.875rem,1.25vw,1rem);line-height:1.4;font-weight:600;letter-spacing:-.012em}
+.credit .orig {font-size:.86em;font-weight:400;margin-right:.25em;color:#aaa}
+.credit .ost {font-size:.89em;font-weight:400;white-space:nowrap}
+.credit .ost::before {content:"· "}
+.credit h2 {font-size:clamp(1.3rem,2.2vw,1.85rem);font-weight:700;text-transform:none;letter-spacing:-.035em;line-height:1.14;margin:.12em 0 0}
+.track .style-tag {grid-area:genre;color:#eee;background:#2b2b2b;padding:.42em .85em;border-radius:2em;font-size:.91rem;line-height:1.16;font-weight:500;white-space:nowrap;justify-self:end}
+.track .toggle {grid-area:play;display:none;color:#111;border-radius:50%;background:#fff;place-items:center;width:clamp(2.8rem,4.2vw,3.35rem);aspect-ratio:1;margin-left:clamp(.25rem,1.2vw,1rem)}
+.toggle svg {width:62%;fill:currentColor}
+.toggle .stop,.playing .toggle .start {display:none}
+.playing .toggle .stop {display:inline}
+.playing .toggle {background:var(--blue)}
+.track audio {grid-area:wave;width:100%}
+.track.ready audio,.track .timeline {display:none}
+.track.ready .toggle {display:grid}
+.track.ready .timeline {display:block}
+.track .timeline {grid-area:wave;position:relative;height:clamp(3.6rem,6.6vw,5.4rem);margin-left:clamp(.25rem,1.2vw,1rem);user-select:none;isolation:isolate}
+.timeline input,.bars {display:block;position:absolute;inset:0;width:100%;height:100%;margin:0;padding:0}
+.timeline input {opacity:0;cursor:pointer;touch-action:pan-y}
+.timeline:has(input:focus-visible) {outline:2px solid var(--blue);outline-offset:4px}
+.bars {fill:#b9b8b7;pointer-events:none}
+.bars .progress {fill:var(--blue);clip-path:inset(0 calc(100% - var(--done,0%)) 0 0)}
+.clock {position:absolute;bottom:30%;padding:.15em .3em;background:#111e;color:#eee;font:500 .8rem/1.15 var(--mono);font-variant-numeric:tabular-nums}
+.elapsed {left:0;color:var(--blue)}
+.timeline:not(.progressed) .elapsed {visibility:hidden}
+.length {right:0}
+@media (hover:hover) {
+  .toggle:hover {background:var(--blue)}
+  .timeline:hover .bars {fill:#d0cfce}
+}
+@media(max-width:855px) {
+  .track {--art:7.55rem;gap:.75rem}
+  .track .timeline,.track .toggle {margin-left:.35rem}
+  .track .style-tag {font-size:.81rem}
+}
+@media(max-width:730px) {
+  .remix-page .wrap {width:calc(100% - 2 * clamp(1.15rem,5.6vw,2.4rem))}
+  .track {
+    --art:clamp(4.8rem,21vw,6rem);
+    grid-template-columns:var(--art) minmax(0,1fr) auto;
+    grid-template-rows:auto auto auto;
+    grid-template-areas:"cover info play" "cover genre play" "wave wave wave";
+    gap:.36rem .85rem;padding-block:1.2rem;
+  }
+  .track .credit {align-self:end}
+  .credit .artist {font-size:.79rem;line-height:1.32}
+  .credit .ost {display:block;font-size:.86em;margin-top:.06rem}
+  .credit .ost::before {content:none}
+  .credit h2 {font-size:clamp(1.05rem,4.45vw,1.4rem);line-height:1.16;letter-spacing:-.03em;text-wrap:balance}
+  .track .style-tag {font-size:.725rem;justify-self:start;align-self:start;padding:.29em .68em}
+  .track .toggle {width:2.75rem;margin:0}
+  .track .timeline {margin:.55rem 0 0;height:3.3rem}
+  .clock {font-size:.72rem}
+  .remix-page .page-nav,.remix-page .bottom-nav {min-height:4.15rem}
+  .remix-page .home-link,.remix-page .next-piece {font-size:.86rem;gap:.32rem}
+  .remix-page .page-nav .translate {font-size:.815rem}
+}
+@media(max-width:365px){
+  .track {--art:4.25rem;column-gap:.6rem}
+  .credit h2 {font-size:1rem}
+  .credit .artist {font-size:.72rem}
+  .credit .ost {font-size:.84em}
+}
