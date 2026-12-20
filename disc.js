@@ -343,7 +343,11 @@
     const mat = material(hero);
     const pearl = mat?.palette === 'rose';
     let draw, frame = 0, height = 1, width = 0, lastAngle = NaN;
-    let pose = 0, velocity = 0, previous = 0;
+    let drive = 0, speed = 0, previous = 0;
+    // The coasting part is stored in units of remaining travel. This keeps
+    // exactly the same resting orientation even after repeated reversals.
+    let coast = 0;
+    const settle = pos => { drive = pos; speed = coast = previous = 0; };
     let entrance = !still && !reduce.matches && scrollY < 2;
     let start = null;
     const position = () => Math.min(1, Math.max(0, scrollY / height));
@@ -356,25 +360,35 @@
       const target = fixed ? 0 : position();
       if (fixed || target >= 1) {
         entrance = false;
-        velocity = previous = 0;
-        pose = target;
+        settle(target);
       }
-      // Exact critically damped response to a wheel/trackpad step. A stopping
-      // gesture settles at its target without oscillation or scroll overrides.
-      const dt = previous ? Math.max(0,Math.min(64,time-previous)) : 1000/60;
-      const omega = 1/68;
-      const error = pose - target;
-      const impulse = velocity + omega * error;
-      const decay = Math.exp(-omega * dt);
-      pose = target + (error + impulse * dt) * decay;
-      velocity = (velocity - omega * impulse * dt) * decay;
-      if (Math.abs(target-pose) < .00023 && Math.abs(velocity) < .000004) {
-        velocity = previous = 0;
-        pose = target;
+
+      // The wheel drives a damped rotor. Smooth discrete wheel steps before
+      // transferring a fraction of their motion to the free-spinning surface.
+      const dt = previous ? Math.min(80,Math.max(0,time-previous)) : 1000/60;
+      const omega = 1/46;
+      const error = drive - target;
+      const impulse = speed + omega*error;
+      const brake = Math.exp(-omega*dt);
+      const next = target + (error + impulse*dt)*brake;
+      speed = (speed - omega*impulse*dt)*brake;
+
+      // Integrate exponential drag over a frame, including the changing input.
+      // Very light gestures die away faster; flings have a longer, capped tail.
+      const travel = next - drive;
+      const drag = 275 + 245 * Math.min(1,Math.abs(coast)/.065);
+      const k = dt/drag;
+      const loss = -Math.expm1(-k);
+      const carry = coast * (1-loss) + .40 * travel * (k ? loss/k : 1);
+      coast = Math.max(-.13, Math.min(.13,carry));
+      drive = next;
+      if (Math.abs(drive-target) + Math.abs(coast) < .0003 && Math.abs(speed) < .000004) {
+        settle(target);
       } else {
         previous = time;
         schedule();
       }
+      const pose = drive - coast;
       let angle = pose*tau*turnsPerCover;
       if (entrance) {
         start ??= time;
@@ -410,10 +424,9 @@
       schedule();
     }
     function reset() {
-      previous = velocity = 0;
       prepare();
-      pose = still || reduce.matches ? 0 : position();
-      if (pose > 0) entrance = false;
+      settle(still || reduce.matches ? 0 : position());
+      if (drive > 0 || reduce.matches) entrance = false;
     }
     function preference() {
       window.removeEventListener('scroll',schedule);
