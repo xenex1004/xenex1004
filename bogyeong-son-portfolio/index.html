@@ -1,0 +1,1846 @@
+<!doctype html>
+<html lang="ko" data-palette="rose">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#9bbcb7">
+  <meta name="description" content="손보경의 A&amp;R 포트폴리오. 앨범 기획안과 선곡, 작·편곡 경험을 소개합니다.">
+  <meta name="robots" content="noindex,nofollow">
+  <title>손보경 | A&amp;R 포트폴리오</title>
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="손보경 | A&amp;R 포트폴리오">
+  <meta property="og:description" content="Hearts2Hearts와 LIGHTSUM 기획안, 선곡과 작·편곡 프로젝트">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="손보경 | A&amp;R 포트폴리오">
+  <link rel="icon" href="data:,">
+  <link rel="preload" href="https://bogyeong-son.prime-lion-1228.chatgpt.site/assets/disc.png" as="image" fetchpriority="high">
+  <script>
+    const palette = new URLSearchParams(location.search).get("palette");
+    if (["style", "poppop", "focus", "volt", "rose", "prism"].includes(palette)) {
+      document.documentElement.dataset.palette = palette;
+    }
+  </script>
+  <style>
+/* Optional proofs use solid, paper-like backgrounds. */
+:root[data-palette="style"]{
+  --cover:#f3ccda;--title:#70213c;--roman:#89405b;--tag:#70213c;--detail:#70213c;--ring:#fff8ea;
+  --paper:#fffaf3;--ink:#42242e;--copy:#493940;--muted:#725561;--blue:#81294b;
+  --line:#e7d4d6;--tint:#fae6eb;--border:#dfc1cb;--highlight:#f7c0d4;
+}
+:root[data-palette="poppop"]{
+  --cover:#2949ba;--title:#fff8e3;--roman:#ffe4b8;--tag:#ffce87;--detail:#ff9460;--ring:#ff9460;
+  --paper:#fff8e3;--ink:#142452;--copy:#33384a;--muted:#595660;--blue:#2949ba;
+  --line:#d9d1b9;--tint:#ffebcd;--border:#cfc6ae;--highlight:#ffc394;
+}
+:root[data-palette="focus"]{
+  --cover:#29282d;--title:#f4f2f0;--roman:#cbc8ce;--tag:#ffbcda;--detail:#ffbcda;--ring:#f6b2d5;
+  --paper:#f1eeeb;--ink:#27252b;--copy:#433f45;--muted:#645b64;--blue:#8a315c;
+  --line:#cec8cb;--tint:#eae0e5;--border:#c6bcc1;--highlight:#ffbcda;
+}
+/* Album colour studies. The first three stops are also used for the
+   disc’s edge, reflected light and the shadow beneath the disc. */
+[data-palette="volt"]{
+  --black:#000000;--violet:#7D39EB;--lime:#C6FF33;--white:#FFFFFF;
+  --cover:radial-gradient(ellipse 38% 116% at 88% 87%,var(--violet) 0%,#7d39ebbd 28%,#7d39eb00 95%),
+          linear-gradient(113deg,var(--black) 26%,#10071f 53%,#42138f 82%,#16062d);
+  --title:var(--white);--roman:var(--lime);--tag:var(--lime);--detail:var(--white);--ring:var(--lime);
+  --paper:var(--white);--ink:var(--black);--copy:#26242c;--muted:#544c61;--blue:var(--violet);
+  --line:#dfdce6;--tint:#f4efff;--border:#d6cfe3;--highlight:var(--lime);
+  --disc-shade:var(--black);--disc-body:var(--violet);--disc-flare:var(--lime);--disc-glow:var(--white);
+  --disc-light:var(--white);
+}
+[data-palette="rose"]{
+  --sage:#9BBCB7;--espresso:#23160E;--blush:#E8B6B9;
+  --cover:radial-gradient(ellipse 48% 120% at 94% 15%,var(--blush) 2%,#e8b6b991 49%,#e8b6b900 95%),
+          linear-gradient(139deg,var(--sage) 14%,#bad0c8 34%,#e4cec6 59%,var(--sage) 93%);
+  --title:var(--espresso);--roman:var(--espresso);--tag:var(--espresso);--detail:var(--espresso);--ring:var(--espresso);
+  --paper:#fcf8f4;--ink:var(--espresso);--copy:#41332a;--muted:#64554a;--blue:#395d55;
+  --line:#ded1c9;--tint:#f6e3e2;--border:#cbbeb2;--highlight:var(--blush);
+  --disc-shade:var(--espresso);--disc-body:var(--sage);--disc-flare:var(--blush);--disc-glow:var(--blush);
+  --disc-light:#fff8ec;
+}
+[data-palette="prism"]{
+  --lime:#D0FFA4;--night:#000181;--violet:#E8A0FF;--blueberry:#006EE9;--sky:#83E7FF;
+  --cover:radial-gradient(ellipse 36% 110% at 99% 106%,var(--blueberry) 1%,#006ee990 36%,#006ee900 90%),
+          radial-gradient(ellipse 48% 132% at 72% -19%,var(--violet) 12%,#e8a0ffbb 38%,#e8a0ff00 84%),
+          linear-gradient(122deg,var(--lime) 7%,#b0fbcf 26%,var(--sky) 50%,var(--sky) 87%);
+  --title:var(--night);--roman:var(--night);--tag:var(--night);--detail:var(--blueberry);--ring:var(--night);
+  --paper:#fcfdff;--ink:var(--night);--copy:#282b4c;--muted:#535578;--blue:#005cc6;
+  --line:#cfd7ec;--tint:#eaf8ff;--border:#c5d4ef;--highlight:var(--lime);
+  --disc-shade:var(--night);--disc-body:var(--blueberry);--disc-flare:var(--lime);--disc-glow:var(--violet);
+  --disc-light:var(--sky);
+}
+.orbit{position:absolute;border:1.4px solid var(--ring);border-radius:100%;width:145%;height:36%;left:-22.5%;top:30.8%;transform:rotate(-22deg);opacity:.82}
+.orbit.front{clip-path:inset(50% 0 0);opacity:.92;filter:none}
+:root{
+  color-scheme:light;
+  --ease:cubic-bezier(.22,.72,.18,1);
+  --sans:Arial, "Helvetica Neue", "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+  --mono:monospace;
+  --gutter:clamp(22px,7.55vw,140px);
+}
+*{box-sizing:border-box}
+html{font-family:var(--sans);-webkit-text-size-adjust:100%;-webkit-font-smoothing:antialiased;background:var(--paper,white);color:var(--ink,#23160e)}
+body,p,h1,h2,h3,dl,dd{margin:0}
+html:lang(ko) .en,html:lang(en) .ko{display:none!important}
+a,button{font:inherit;color:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+a{text-decoration:none}
+button{border:0;padding:0;background:none}
+:focus-visible{outline:2px solid var(--blue,#395d55);outline-offset:5px}
+.hero :focus-visible{outline-color:var(--title)}
+::selection{background:var(--highlight);color:var(--ink)}
+.sprites{position:absolute;inset:0;pointer-events:none}
+.skip{position:fixed;top:-8rem;left:5%;padding:1rem;z-index:25;background:var(--paper)}
+.skip:focus{top:1rem}
+.wrap{width:min(calc(100% - 2 * var(--gutter)),1280px);margin-inline:auto}
+@media(min-width:821px){
+  .portfolio{--gutter:clamp(6.3vw,20vw - 7rem,11.5vw)}
+  .portfolio .wrap{max-width:68rem}
+}
+.icon{width:1.2rem;height:1.2rem;display:block;fill:none;stroke:currentColor;stroke-width:1.55;stroke-linecap:round;stroke-linejoin:round;flex:none}
+
+/* Cover typography and the original colour studies. */
+.hero{position:relative;overflow:hidden;isolation:isolate;color:var(--title);background:var(--cover)}
+.hero:after{content:"";position:absolute;inset:0;background:url(https://bogyeong-son.prime-lion-1228.chatgpt.site/assets/grain.svg);opacity:.28;mix-blend-mode:soft-light;z-index:-1;pointer-events:none}
+.cover{position:relative;display:flex;align-items:center;min-height:clamp(460px,39vw,560px);padding-block:4.7rem}
+.intro{position:relative;z-index:2}
+.kicker{display:flex;align-items:center;color:var(--tag);font-weight:600;line-height:1.4;gap:.92em}
+.kicker span{height:.22em;width:.22em;background:var(--detail);border-radius:50%}
+.portfolio .kicker{font:600 clamp(.94rem,1.16vw,1.12rem)/1.2 var(--mono);letter-spacing:.13em}
+h1{display:flex;align-items:baseline;font-weight:900;letter-spacing:-.105em}
+.portfolio h1{margin:1.48rem 0 clamp(2.05rem,3.4vw,3.35rem);flex-direction:column;align-items:flex-start}
+.name{font-size:clamp(5.6rem,8vw,7.85rem);letter-spacing:normal;line-height:1.1;font-weight:900;margin-left:-.05em}
+.roman{font-weight:400;line-height:1.1;letter-spacing:-.038em;text-transform:uppercase;color:var(--roman)}
+.portfolio .roman{margin:.43em 0 0 -.037em;font-size:clamp(1.95rem,2.68vw,2.65rem)}
+.actions{display:flex;align-items:center;gap:clamp(1.75rem,2.7vw,2.9rem)}
+.action{display:inline-flex;position:relative;align-items:center;gap:.58rem;min-height:44px;font-size:1rem;font-weight:500;letter-spacing:-.01em;color:var(--title)}
+.action .icon{width:1.09em;height:1.09em}
+.portfolio .action:before,.portfolio .action:after,.translate:before,.translate:after{
+  content:"";height:1px;position:absolute;inset:auto 0 2px;background:currentColor;opacity:.34;pointer-events:none
+}
+.portfolio .action:after,.translate:after{opacity:1;transform:scaleX(0);transform-origin:right;transition:transform .38s var(--ease)}
+:is(.action,.translate):is(:focus-visible,:hover):after{transform:scaleX(1);transform-origin:left}
+.action .icon,.dl{transition:transform .38s var(--ease)}
+#quick-cv:hover .icon,.file:hover .dl{transform:translateY(2px)}
+#contact:hover .icon{transform:translateY(-2px) rotate(-6deg)}
+[data-palette="volt"] .action .icon{color:var(--lime)}
+
+/* The fine line in front of the platter is a separate arc. */
+.art{position:absolute;top:50%;right:.15%;width:50%;aspect-ratio:1;transform:translateY(-50%);pointer-events:none}
+.orb-shadow{position:absolute;inset:84.5% auto auto 19%;width:62%;height:6.1%;filter:blur(13px);border-radius:100%;background:radial-gradient(ellipse closest-side,#23160e77,transparent)}
+.platter{position:absolute;inset:7%;filter:drop-shadow(6px 15px 18px #2115212b)}
+.arc{position:absolute;inset:0 auto 0 -15%;width:130%;height:100%;transform:rotate(-21deg);color:var(--ring);overflow:visible}
+.arc path{vector-effect:non-scaling-stroke;stroke-width:1;stroke-linecap:round}
+.arc-back path{stroke:currentColor;opacity:.49}
+.disc,.fallback-disc,.record{position:absolute;inset:0;display:block;width:100%;height:100%}
+.record{visibility:hidden}
+.platter.ready .record{visibility:visible}
+.platter.ready .fallback-disc{visibility:hidden}
+.fallback-disc{transform-style:preserve-3d;transform:rotateY(var(--yaw,0deg))}
+.disc{object-fit:contain;transform:rotate(-4deg);filter:grayscale(.92) sepia(.16)}
+.rim{position:absolute;top:8%;left:49.5%;width:1%;height:87%;border-radius:50%;background:linear-gradient(180deg,var(--disc-shade),#fff 22%,var(--disc-body) 45%,#fff 78%,var(--disc-flare));transform:rotateY(90deg)}
+.preview .platter{inset:8%}
+.preview .kicker{font-family:var(--mono);font-weight:800;text-transform:uppercase}
+.preview .orbit{opacity:.62}
+.preview .name{line-height:1.15}
+
+/* The same two columns carry through from the introduction to experience. */
+section{position:relative;display:grid;grid-template-columns:32% minmax(0,1fr);gap:0;align-items:start;padding-block:clamp(4.3rem,6.1vw,5.25rem);scroll-margin-top:1.5rem}
+section+section:before{content:"";position:absolute;inset:0 0 auto;height:1px;background:var(--border);transform-origin:left}
+h2{font-size:clamp(2.3rem,3.5vw,3.125rem);font-weight:700;letter-spacing:-.064em;line-height:.99;text-transform:uppercase;margin-left:-.045em}
+.about-title{display:flex;flex-direction:column;align-items:flex-start;gap:1.1rem}
+.about-title .portrait{display:block;width:clamp(7.5rem,11vw,10rem);height:auto}
+.translate{position:relative;color:var(--blue);min-height:32px;font-size:.93rem;letter-spacing:-.012em;font-weight:500}
+.copy{max-width:47rem;color:var(--copy);font-size:clamp(1rem,1.25vw,1.115rem);font-weight:400;letter-spacing:-.012em;line-height:1.78;word-break:keep-all;text-wrap:pretty}
+.copy h3{font-size:clamp(1.68rem,2.45vw,2.45rem);font-weight:700;letter-spacing:-.04em;color:var(--ink);line-height:1.32;margin:-.08em 0 .95em;word-break:keep-all;text-wrap:balance}
+.copy p+p{margin-top:.95rem}
+.copy.en,.note.en{letter-spacing:normal;line-height:1.7}
+.copy.en h3{letter-spacing:-.045em;font-weight:700;line-height:1.12}
+.line{display:flex;gap:1.12rem;justify-content:space-between;align-items:baseline}
+.line h3{font-size:clamp(1.24rem,1.67vw,1.58rem);font-weight:700;letter-spacing:-.045em;line-height:1.4;text-wrap:pretty;word-break:keep-all}
+article{padding-block:2rem}
+article:first-child{padding-top:.15rem}
+article:last-child{padding-bottom:0}
+article+article{border-top:1px solid var(--line)}
+.date{color:var(--muted);font:400 .84rem/1.55 var(--mono);white-space:nowrap;letter-spacing:.025em;font-variant-numeric:tabular-nums}
+.role{font-size:1rem;letter-spacing:normal;font-weight:500;color:var(--blue);margin-top:.38rem;line-height:1.6;text-wrap:pretty}
+.note{color:var(--muted);font-size:.94rem;line-height:1.65;font-weight:400;letter-spacing:normal;word-break:keep-all;max-width:42rem;margin-top:.32rem;text-wrap:pretty}
+#experiences{--row-space:.58rem;padding-block:clamp(2rem,3.25vw,2.9rem)}
+#experiences>h2{font-size:clamp(1.8rem,2.9vw,2.65rem);letter-spacing:-.064em}
+#experiences article+article{padding-top:var(--row-space)}
+#experiences article:not(:last-child){padding-bottom:var(--row-space)}
+#experiences .line{flex-direction:row;gap:.6rem}
+#experiences .line h3{font-size:clamp(1.0625rem,1.36vw,1.225rem);line-height:1.22;letter-spacing:-.035em}
+#experiences .date{font-size:.8rem;line-height:1.22}
+#experiences .role{word-break:keep-all;margin-top:.12rem;line-height:1.32;font-size:.9rem;font-weight:400;color:var(--blue)}
+.files{display:grid;grid-template-columns:1fr 1fr;gap:1.7rem}
+.file{display:flex;align-items:center;min-height:64px;gap:.68rem;position:relative;border-bottom:1px solid var(--border);padding:.85rem 0;font-size:1.07rem;font-weight:700;letter-spacing:-.02em;transition:color .28s}
+.file:after{position:absolute;content:"";background:var(--blue);inset:auto 0 -1px;height:1px;transform-origin:left;transform:scaleX(0);transition:transform .48s var(--ease)}
+.file:is(:focus-visible,:hover):after{transform:scaleX(1)}
+.file:hover{color:var(--blue)}
+.file .icon{color:var(--blue);width:1.28rem;height:1.28rem}
+.file small{font:400 .78rem/1 var(--mono);letter-spacing:.085em;color:var(--muted)}
+.file .dl{margin-left:auto;color:currentColor;width:1.16rem;height:1.16rem}
+
+/* Skills are readable in place and use the same two columns as the résumé files. */
+#resume{padding-bottom:clamp(2.8rem,4.7vw,5rem)}
+#skills{padding-top:clamp(2.8rem,4.7vw,5rem)}
+.software{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.7rem;list-style:none;padding:0;margin:0}
+.software li{display:flex;align-items:flex-start;gap:.8rem;min-width:0}
+.software img{flex:none;width:2.25rem;height:2.25rem;margin-top:.48rem}
+.software .live-icon{transform:scale(1.09)}
+.software h3{font-size:1.22rem;font-weight:700;letter-spacing:-.035em;line-height:1.25}
+.software p,.disciplines dd{font-size:.96rem;line-height:1.55;letter-spacing:0;font-weight:400;color:var(--copy);word-break:keep-all;text-wrap:pretty}
+.software p{margin-top:.15rem;color:var(--muted)}
+.disciplines{border-top:1px solid var(--line);margin-top:1.7rem;padding-top:1.25rem;display:grid;gap:.88rem}
+.disciplines div{display:grid;grid-template-columns:clamp(5.2rem,12vw,11rem) 1fr;align-items:baseline;gap:.85rem}
+:lang(en) .disciplines div{grid-template-columns:clamp(9.25rem,12vw,11rem) 1fr}
+html:lang(en) .disciplines dd{text-wrap:balance}
+.disciplines dt{font-size:1rem;line-height:1.55;font-weight:700;color:var(--blue);letter-spacing:-.02em}
+html:has(#skills:target){scroll-behavior:auto}
+footer{background:var(--tint)}
+[data-palette="rose"] footer{background:linear-gradient(110deg,var(--sage),#ded8d0,var(--blush))}
+[data-palette="prism"] footer{background:linear-gradient(110deg,var(--lime),var(--sky),var(--violet))}
+[data-palette="volt"] footer{background:var(--lime)}
+footer .wrap{display:flex;align-items:center;justify-content:space-between;gap:1.1rem;padding-block:2.25rem}
+.byline{font-weight:700;font-size:1.26rem;line-height:1.15;text-transform:uppercase;letter-spacing:-.045em}
+.mail-link{display:flex;align-items:center;gap:.55rem;letter-spacing:-.015em;font-size:1rem}
+.mail-link:hover,.address a:hover{text-decoration:underline;text-underline-offset:.3em}
+dialog{border:none;box-shadow:0 18px 85px #25131a26;background:var(--paper);color:var(--ink);padding:2.2rem;width:min(92%,440px);border-radius:12px}
+dialog::backdrop{background:#23160e55;backdrop-filter:blur(6px)}
+html{scrollbar-gutter:stable}
+body:has(dialog[open]){overflow:hidden}
+.contact-head,.address{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.contact-head h2{font-size:2.18rem}
+dialog p{font-weight:650;font-size:1.12rem;margin:1.6rem 0 .35rem}
+dialog p span{font-size:1rem;color:var(--muted);font-weight:700;margin-left:.25rem}
+.close,.copy-mail{padding:.6rem;border-radius:50%;display:grid;place-items:center}
+.close:hover,.copy-mail:hover{background:var(--tint)}
+.address{color:var(--blue);font-size:1.04rem;letter-spacing:-.015em;border-bottom:1px solid var(--border);padding:.36rem 0}
+.feedback{display:block;min-height:2.75rem;padding-top:.52rem;font-size:.92rem;color:var(--blue)}
+.primary{width:100%;display:flex;align-items:center;justify-content:center;gap:.56rem;min-height:50px;font-weight:700;font-size:1rem;border-radius:5px;background:var(--ink);color:var(--paper);transition:background .2s}
+.primary:hover{background:var(--blue)}
+
+@media(min-width:960px){
+  section>h2,.about-title{position:sticky;top:3rem}
+}
+@media(max-width:1100px){
+  :root{--gutter:6.3vw}
+  .cover{min-height:445px;padding-block:4rem}
+  .art{width:50%;right:0}
+  .name{font-size:clamp(4.7rem,8.6vw,6rem)}
+  .portfolio .roman{font-size:clamp(1.65rem,2.95vw,2.06rem)}
+  .portfolio h1{margin-block:1.24rem 1.96rem}
+  h2{font-size:clamp(2.05rem,3.7vw,2.56rem)}
+  .copy h3{font-size:clamp(1.55rem,2.76vw,1.91rem)}
+  .files,.software{gap:1rem}
+  .software li{gap:.75rem}
+}
+@media(max-width:820px){
+  section{display:block;padding-block:3.2rem}
+  #experiences{--row-space:.55rem;padding-block:1.75rem}
+  #experiences>h2{margin-bottom:.85rem}
+  h2{margin-bottom:1.85rem;font-size:2.2rem}
+  .about-title{display:grid;grid-template-columns:1fr auto;align-items:center;justify-items:start;margin-bottom:1.92rem;gap:.45rem 1rem}
+  .about-title .portrait{grid-column:2;grid-row:1/3;width:clamp(5.25rem,23vw,7.5rem)}
+  .about-title h2{align-self:end}
+  .about-title .translate{align-self:start}
+  .about-title h2,.contact-head h2{margin-bottom:0}
+  .cover{min-height:390px;padding-block:3.7rem}
+  .art{right:-1%;width:51%}
+  .name{font-size:clamp(4.1rem,9.6vw,5.1rem)}
+  .portfolio .roman{font-size:clamp(1.35rem,3.5vw,1.8rem)}
+  .portfolio h1{margin-block:1.22rem 1.88rem}
+  article{padding-block:1.68rem}
+  .copy h3{font-size:1.82rem}
+  .actions{gap:1.55rem}
+}
+@media(max-width:590px){
+  :root{--gutter:max(21px,6.2vw)}
+  .cover{padding-block:0;min-height:clamp(402px,103vw,512px)}
+  .intro{position:static;width:100%;padding-top:.2rem}
+  .portfolio h1,.portfolio .kicker,.actions{position:relative;z-index:2}
+  .portfolio .kicker{font-size:.95rem}
+  .portfolio h1{margin:clamp(1.25rem,5.6vw,1.88rem) 0 clamp(5.5rem,22vw,7.5rem)}
+  .name{font-size:clamp(3.7rem,15.4vw,5rem)}
+  .portfolio .roman{font-size:clamp(1.15rem,4.95vw,1.65rem);margin-top:.48em}
+  .actions{gap:1.5rem}
+  .action{font-size:.97rem;gap:.4em}
+  .art{width:66%;top:54.5%;right:-7.6%}
+  .platter{inset:6%}
+  .arc{transform:rotate(-29deg)}
+  .orb-shadow{filter:blur(8px)}
+  section{padding-block:2.8rem}
+  h2{font-size:2rem;margin-bottom:1.5rem}
+  .about-title{margin-bottom:1.56rem}
+  .translate{font-size:.9rem}
+  .copy h3{font-size:clamp(1.29rem,5.53vw,1.64rem);line-height:1.45;letter-spacing:-.04em}
+  .copy.en h3{font-size:1.52rem;line-height:1.27}
+  .copy p,.note{line-height:1.8}
+  .files{display:block}
+  .file{min-height:60px;font-size:1rem}
+  .line{flex-direction:column-reverse;gap:.32rem}
+  .line h3{font-size:1.24rem}
+  .date{font-size:.875rem}
+  .note{margin-top:.52rem}
+  #experiences>h2{font-size:1.65rem}
+  #experiences .line{gap:.45rem}
+  #experiences .line h3{font-size:1rem}
+  #experiences .date{font-size:.75rem;letter-spacing:0}
+  #experiences .role{font-size:.8625rem}
+  .role{margin-top:.32rem;font-size:1rem}
+  article{padding-block:1.46rem}
+  #resume{padding-bottom:2.4rem}
+  #skills{padding-top:2.4rem}
+  .software{grid-template-columns:1fr;gap:1.35rem}
+  .software li{gap:.8rem}
+  .software img{width:2rem;height:2rem}
+  .software h3{font-size:1.15rem}
+  .disciplines{gap:.85rem;margin-top:1.45rem}
+  .disciplines div{grid-template-columns:4.4rem 1fr;gap:.7rem}
+  :lang(en) .disciplines div{display:block}
+  :lang(en) .disciplines dt{margin-bottom:.14rem}
+  footer .wrap{flex-direction:column;align-items:flex-start;gap:.98rem;padding-block:2rem}
+  dialog{padding:1.5rem}
+  .address{font-size:.965rem}
+}
+@media(max-width:380px){
+  .art{right:-9%;width:64%;top:54%}
+  .name{font-size:16vw}
+  .portfolio .roman{font-size:4.95vw}
+  dialog{padding:1.2rem}
+  .copy h3{font-size:5.53vw}
+}
+@media(prefers-reduced-motion:no-preference){
+  html{scroll-behavior:smooth}
+  .portfolio .kicker,.portfolio .actions{animation:intro .73s var(--ease) both}
+  .portfolio .name{animation:lift .87s var(--ease) .07s both}
+  .portfolio .roman{animation:lift .92s var(--ease) .16s both}
+  .portfolio .actions{animation-delay:.26s}
+  .portfolio .art{animation:settle 1.11s var(--ease) both}
+  .arc path{stroke-dasharray:1 1;animation:etch .86s var(--ease) .11s backwards}
+  .arc-front path{animation-delay:.42s}
+  dialog[open]{animation:intro .32s var(--ease)}
+  dialog[open]::backdrop{animation:veil .24s ease}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*:before,*:after{transition:none!important;animation:none!important}
+}
+@keyframes intro{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@keyframes lift{from{opacity:0;clip-path:inset(0 -8% 95% -8%);transform:translateY(.28em)}to{opacity:1;clip-path:inset(-24% -9% -35% -9%);transform:none}}
+@keyframes settle{from{opacity:0;transform:translateY(-46%) scale(.967)}to{opacity:1;transform:translateY(-50%)}}
+@keyframes etch{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@keyframes veil{from{opacity:0}}
+/* Full-width colour fields, aligned to the same margins as the cover. */
+@media screen {
+  [data-palette="rose"] .portfolio .wrap.body{width:100%;max-width:none}
+  [data-palette="rose"] .portfolio section{
+    padding-inline:max(var(--gutter),50% - 34rem);
+    scroll-margin-top:0;
+    background-color:var(--paper);
+    color:var(--ink);
+  }
+  [data-palette="rose"] .portfolio section+section:before{content:none}
+  [data-palette="rose"] :is(#about,#resume){
+    --paper:#000;--ink:#fcf8f4;--copy:#e5d8cf;--blue:var(--sage);
+    --muted:#d2c4bd;--border:#fcf8f459;
+  }
+  [data-palette="rose"] :where(#about,#resume,#works) h2{color:var(--blush)}
+  [data-palette="rose"] #about{padding-bottom:clamp(1.1rem,2.2vw,2rem)}
+  [data-palette="rose"] #resume{padding-top:clamp(1.4rem,2.6vw,2.75rem)}
+  [data-palette="rose"] #skills{--paper:#fcf8f4;--line:#cbbeb2}
+  [data-palette="rose"] #education{
+    --paper:#e4ece8;--line:#b7c9c3;--muted:#4e5d58;--blue:#324f48;
+  }
+  [data-palette="rose"] #experiences{
+    --paper:var(--sage);--blue:#18332f;--muted:#30403d;--line:#18332f42;
+  }
+  [data-palette="rose"] #works{
+    --paper:#131110;--ink:#fcf8f4;--blue:var(--sage);--muted:#bfb6ae;--tint:#292525;
+  }
+  [data-palette="rose"] #works .book:after{box-shadow:inset 0 0 0 1px #fcf8f429}
+  [data-palette="rose"] #playlists{--paper:#f5e3e2;--blue:#354e48}
+  [data-palette="rose"] #works{isolation:isolate}
+  [data-palette="rose"] #works:after{
+    content:"";position:absolute;inset:0;z-index:-1;background:url(https://bogyeong-son.prime-lion-1228.chatgpt.site/assets/grain.svg);
+    opacity:.07;pointer-events:none;
+  }
+  [data-palette="rose"] .portfolio section ::selection{background:var(--ink);color:var(--paper)}
+}
+/* A quiet, local colour shift. The text and layout stay fixed. */
+@media screen {
+  :where(.portfolio section h2){position:relative}
+  .portfolio section h2::after{
+    content:"";position:absolute;left:.055em;top:calc(100% + .22em);
+    width:1.3em;height:1px;background:currentColor;opacity:.7;
+    transform-origin:left center;pointer-events:none;
+  }
+}
+@media screen and (max-width:820px){
+  .portfolio .about-title{row-gap:1rem}
+  .portfolio #experiences>h2{margin-bottom:1.25rem}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+  .portfolio section h2.draw-line::after{animation:section-line 1.15s var(--ease) both}
+  [data-palette="rose"] .portfolio .hero::before{
+    content:"";position:absolute;inset:0;pointer-events:none;z-index:-1;
+    background:#fffaf3;opacity:var(--veil,0);transition:opacity .16s ease-out;
+  }
+  [data-palette="rose"] #skills{--shade:#ead9d2;--lit:#fffcf8}
+  [data-palette="rose"] #education{--shade:#c5d8d2;--lit:#f5faf8}
+  [data-palette="rose"] #experiences{--lit:#dcebe7}
+  [data-palette="rose"] #works{--lit:#343130}
+  [data-palette="rose"] #playlists{--shade:var(--blush);--lit:#fcf0f0}
+  [data-palette="rose"] .portfolio .body>section:not(#about,#resume){
+    background-color:color-mix(in srgb,var(--shade,var(--paper)),var(--lit) var(--light-level,0%));
+    transition:background-color .16s ease-out;
+  }
+}
+@keyframes section-line{
+  from{transform:scaleX(0);opacity:0}
+  to{transform:scaleX(1);opacity:.7}
+}
+@media print{
+  .actions,.translate,.skip,footer{display:none}
+  section>h2,.about-title{position:static}
+  article,h2{break-inside:avoid}
+  *{animation:none!important}
+}
+
+/* Project index and the four record sleeves */
+.work-grid,.album-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(1.5rem,2.3vw,2.4rem)}
+.work-grid a,.album-grid a{display:block;min-width:0}
+.book,.sleeve{position:relative;display:block;overflow:hidden;isolation:isolate}
+.book{aspect-ratio:16/9;background:var(--tint)}
+.book img{display:block;width:100%;height:100%;object-fit:cover}
+.art-frame{position:relative;display:block;overflow:hidden;width:100%}
+.art-frame img,.press-view .art-frame img{position:absolute;display:block;max-width:none;height:auto}
+.score-cover{background:white}
+.lineup-cover{display:grid;place-items:center;background:black}
+.lineup-cover .art-frame{width:calc(100% * 359 / 362 * 9 / 16)}
+.book .art-frame img{transition:none}
+.book .art-frame{transition:transform .65s var(--ease)}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){
+  .feature:hover .art-frame img{transform:none}
+  .feature:hover .art-frame{transform:scale(1.025)}
+}
+@media(prefers-reduced-motion:reduce){.book .art-frame{transition:none}}
+.album-grid .sleeve,.remix-art .sleeve{aspect-ratio:16/9}
+.album-grid .sleeve:before,.remix-art .sleeve:before{inset:auto 0;top:50%;transform:translateY(-50%);aspect-ratio:1}
+.feature:last-child{margin-bottom:0}
+.book:after,.sleeve:after{content:"";position:absolute;inset:0;box-shadow:inset 0 0 0 1px #23160e12;pointer-events:none}
+.feature{margin-bottom:2.15rem}
+.entry{display:flex;align-items:center;gap:1.25rem;justify-content:space-between}
+.feature .entry,.album .entry{align-items:flex-start;gap:.5rem;padding-top:1.06rem}
+.entry h3{font-weight:700;font-size:clamp(1.27rem,1.68vw,1.65rem);letter-spacing:-.045em;line-height:1.23;text-wrap:balance;word-break:keep-all}
+.entry p{color:var(--blue);font-size:.96rem;line-height:1.48;margin-top:.31rem;font-weight:400;word-break:keep-all;text-wrap:pretty}
+.entry .date{display:block;font-size:.8rem;letter-spacing:.025em;margin-top:.2rem}
+.entry .icon{width:1.25rem;height:1.25rem;stroke-width:1.7}
+.feature .icon,.album .icon{margin-top:.15rem}
+.playlist-heading{align-self:start}
+.playlist-heading .textlink{margin-top:1.45rem}
+.album-grid{row-gap:2.45rem}
+.sleeve{aspect-ratio:1/1;background:var(--tint)}
+.sleeve:before{content:"";position:absolute;inset:0;background:url('https://bogyeong-son.prime-lion-1228.chatgpt.site/assets/sleeves.webp') var(--corner) / 201% auto no-repeat}
+.cover-0{--corner:0% 0%}
+.cover-1{--corner:100% 0%}
+.cover-2{--corner:0% 100%}
+.cover-3{--corner:100% 100%}
+a:hover .entry h3,.home-link:hover,.next-piece:hover{color:var(--blue)}
+@media(min-width:960px){
+  .playlist-heading{position:sticky;top:3rem}
+}
+@media(max-width:820px){
+  #works h2 br{display:none}
+  .playlist-heading{display:flex;align-items:center;justify-content:space-between;margin-bottom:1.85rem}
+  .playlist-heading h2,.playlist-heading .textlink{margin:0}
+}
+@media(max-width:620px){
+  .work-grid,.album-grid{grid-template-columns:1fr}
+  .feature{margin-bottom:1.8rem}
+  .entry h3{font-size:1.24rem}
+  .entry p{font-size:.935rem;margin-top:.25rem}
+  .entry{gap:.55rem}
+  .album-grid{column-gap:1rem;row-gap:1.68rem}
+  .playlist-heading{margin-bottom:1.5rem}
+  #works h2{font-size:clamp(1.62rem,7.9vw,2.2rem)}
+}
+
+/* Shared project pages */
+.detail main{display:flex;flex-direction:column;min-height:calc(100svh - 5.95rem)}
+.page-nav,.bottom-nav,.home-link,.next-piece,.textlink,.enlarge,.dismiss,.pages,.deck-tools,.zoom-tools{display:flex;align-items:center}
+.page-nav,.bottom-nav{justify-content:space-between;gap:1rem;min-height:6.25rem}
+.page-nav{border-bottom:1px solid var(--border)}
+.bottom-nav{border-top:1px solid var(--border)}
+.home-link,.next-piece,.textlink,.enlarge,.dismiss{gap:.68rem;font-weight:700;font-size:1rem;line-height:1.35;letter-spacing:-.02em;min-height:44px}
+.home-link{flex:none}
+.next-piece{text-align:right;justify-content:flex-end}
+.textlink{display:inline-flex;color:var(--blue);border-bottom:1px solid currentColor;min-height:40px;gap:.45rem;letter-spacing:0;word-break:keep-all}
+.textlink .icon{width:1.04em;height:1.04em}
+.page-core{margin-block:auto;padding:clamp(3.7rem,6.5vw,7rem) 0}
+.eyebrow,.when,.status,.counter,.slide-label{color:var(--blue);font-size:.94rem;font-weight:700;line-height:1.5}
+.eyebrow{display:flex;align-items:baseline;gap:.5rem 1.15rem;flex-wrap:wrap;letter-spacing:.01em}
+.when,.status,.counter{font-family:var(--mono);letter-spacing:.045em;font-variant-numeric:tabular-nums}
+.when{color:var(--muted);font-size:.85rem;font-weight:400}
+.detail h1{display:block;margin:.27em 0 0 -.04em;line-height:.99;letter-spacing:-.074em;font-size:clamp(2.65rem,4.85vw,4.7rem);font-weight:700;word-break:keep-all;text-wrap:balance}
+.detail h1:has(.ko){letter-spacing:-.06em;line-height:1.2}
+.lead{font-size:clamp(1.05rem,1.39vw,1.32rem);font-weight:400;letter-spacing:-.012em;line-height:1.66;max-width:30em;word-break:keep-all;text-wrap:pretty;margin-top:1.4rem;color:var(--copy)}
+.project-heading .textlink,.album-body .textlink{margin-top:1.65rem}
+.project-body{display:grid;grid-template-columns:40% minmax(0,1fr);column-gap:9%;align-items:start}
+.note-row{display:grid;grid-template-columns:23% minmax(0,1fr);column-gap:5%;align-items:baseline;padding-block:1.65rem}
+.note-row:first-child{padding-top:0}
+.note-row:last-child{padding-bottom:0}
+.note-row+.note-row{border-top:1px solid var(--line)}
+.note-row h3{font-size:1.14rem;line-height:1.45;letter-spacing:-.034em;color:var(--blue);word-break:keep-all}
+.note-row p{font-size:1rem;font-weight:400;line-height:1.8;word-break:keep-all;text-wrap:pretty;color:var(--copy)}
+.album-body{display:grid;grid-template-columns:41% minmax(0,1fr);gap:9%;align-items:center;max-width:1120px;margin:auto}
+.album-body .sleeve{box-shadow:0 1rem 2rem -1.2rem #31231d50}
+.album-body .eyebrow{font:700 .88rem/1.4 var(--mono);text-transform:uppercase;letter-spacing:.13em}
+.status{display:inline-flex;align-items:center;gap:.72rem;margin-top:1.8rem;color:var(--muted)}
+.status:before{content:"";width:1.85rem;height:1px;background:var(--muted)}
+/* Proposal reader */
+.proposal{display:grid;grid-template-columns:32% 62%;gap:6%;align-items:center}
+.proposal .project-heading{padding-bottom:2.2rem}
+.proposal h1{font-size:clamp(1.9rem,3.92vw,3.7rem)}
+.book-title{font-size:clamp(1.5rem,2.15vw,2.1rem);letter-spacing:-.052em;font-weight:700;line-height:1.24;margin-top:.46rem}
+.proposal .lead{font-size:clamp(1.05rem,1.25vw,1.2rem)}
+.proposal+.liner,.album-body+.liner{width:62%;margin:clamp(2.9rem,4.5vw,4.75rem) 0 0 auto}
+.slides{display:flex;overflow:auto hidden;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;scrollbar-width:none;background:var(--tint);box-shadow:0 1.5rem 2.5rem -2.35rem #44312e80,0 0 0 1px #23160e0c}
+.slides::-webkit-scrollbar{display:none}
+.slides img{display:block;flex:none;width:100%;height:auto;aspect-ratio:16/9;scroll-snap-align:start}
+.pages button{display:grid;place-items:center;min-width:46px;height:46px}
+.pages button:disabled{opacity:.28;cursor:default}
+.deck-tools,.zoom-tools{justify-content:space-between;gap:1rem}
+.deck-tools{margin:.8rem 0 0 -.76rem}
+.pages{gap:.25rem;flex:none}
+.counter{font-size:.9rem;white-space:nowrap}
+.slide-label{font-size:.93rem;text-align:center;color:var(--muted)}
+.enlarge,.dismiss{gap:.5rem;font-size:.94rem;flex:none}
+.enlarge .icon{height:1.05rem;width:1.05rem}
+.enlarge:hover,.pages button:not(:disabled):hover{color:var(--blue)}
+.lightbox{width:min(97vw,calc((100dvh - 6rem)*16/9));max-width:100%;max-height:100dvh;padding:0;border-radius:0;background:none;color:#fff}
+.lightbox::backdrop{background:#170f0aeb}
+.zoom-stage img{display:block;width:100%;height:auto}
+.lightbox .counter{color:inherit}
+.zoom-tools{padding:.35rem .8rem 0 0}
+.zoom-tools button:hover{color:var(--blush)!important}
+.lightbox :focus-visible{outline-color:white;outline-offset:0}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media(max-width:1090px){
+  .project-body{grid-template-columns:39% minmax(0,1fr);column-gap:7%}
+  .project-body .note-row{display:block}
+  .project-body .note-row h3{margin-bottom:.65rem}
+  .proposal{grid-template-columns:35% 60%;gap:5%}
+  .proposal+.liner{width:100%}
+  .slide-label{display:none}
+}
+@media(max-width:820px){
+  .page-nav,.bottom-nav{min-height:5.4rem}
+  .proposal,.project-body{display:block}
+  .project-body .liner{margin-top:2.5rem}
+  .proposal h1,.detail h1{font-size:clamp(2.5rem,7.2vw,3.7rem)}
+  .album-body{grid-template-columns:40% minmax(0,1fr);gap:6%}
+  .lead{margin-top:1rem}
+  .project-heading .textlink{margin-top:1rem}
+  .page-core{padding-block:3.25rem}
+  .album-body+.liner{width:100%}
+}
+@media(max-width:620px){
+  .home-link,.next-piece{font-size:.95rem;gap:.5rem}
+  .page-nav{min-height:4.5rem}
+  .page-core{padding-block:2.62rem}
+  .note-row{display:block;padding-block:1.35rem}
+  .note-row h3,.project-body .note-row h3{margin-bottom:.48rem}
+  .album-body{display:block}
+  .album-body .sleeve{margin-bottom:2rem;max-width:min(100%,42svh)}
+  .album-body h1{font-size:clamp(2.16rem,10vw,3rem)}
+  .detail .lead{font-size:1.04rem}
+  .proposal h1{font-size:clamp(2.08rem,10.3vw,3rem)}
+  .deck-tools{margin-top:.4rem}
+  .proposal+.liner{margin-top:2rem}
+  .pages{gap:0}
+  .lightbox{width:100vw}
+  .status{margin-top:1.32rem}
+  .page-nav .translate{font-size:.866rem}
+  .bottom-nav .next-piece{max-width:63%;text-wrap:balance}
+}
+@media(prefers-reduced-motion:no-preference){
+  .book img,.sleeve:before{transition:transform .78s var(--ease)}
+  .entry .icon,.textlink .icon,.next-piece .icon,.home-link .icon{transition:transform .48s var(--ease)}
+  .feature:hover img{transform:scale(1.025)}
+  .album-grid .album:hover .sleeve:before,.feature:hover .remix-art .sleeve:before{transform:translateY(-50%) scale(1.025)}
+  a:hover .entry .icon,.textlink:hover .icon{transform:translate(2px,-2px)}
+  .home-link:hover .icon{transform:translateX(-3px)}
+  .next-piece:hover .icon{transform:translateX(3px)}
+  .page-core{animation:intro .65s var(--ease) backwards}
+}
+@media print{.page-nav,.bottom-nav,.deck-tools{display:none}.note-row,.album,.feature{break-inside:avoid}}
+
+.project-heading .textlink{display:flex;width:fit-content}
+.project-heading .textlink+.textlink{margin-top:.55rem}
+html:has(#works:target, #playlists:target, #experiences:target){scroll-behavior:auto}
+@media(max-width:380px){
+  .album-grid{column-gap:.82rem}
+  .page-nav{gap:.4rem}
+  .page-nav .home-link{font-size:.88rem}
+  .page-nav .translate{font-size:.825rem}
+}
+@media(prefers-reduced-motion:reduce){
+  .detail .page-core{animation:none}
+}
+
+/* The live set shares the proposal grid, with room for the source credit. */
+.set-video{display:block;min-width:0}
+.video-still{display:grid;place-items:center;position:relative;aspect-ratio:16 / 9;background-size:cover;background-position:center;background-color:var(--ink)}
+.video-duration{position:absolute;bottom:.8rem;right:.8rem;padding:.24rem .44rem;font:700 .84rem/1.3 var(--mono);letter-spacing:.06em;color:white;background:#140d09cc}
+.video-play{display:grid;place-items:center;width:clamp(3.15rem,5.1vw,4.5rem);aspect-ratio:1;border:1px solid #fff9;background:#1b130e8c;border-radius:50%;transition:background .4s var(--ease)}
+.video-play:after{content:'';background:var(--paper);width:30%;height:34%;margin-left:7%;clip-path:polygon(0 0,100% 50%,0 100%)}
+.set-video:is(:hover,:focus-visible) .video-play{background:#23160ee6}
+.video-credit{display:flex;align-items:baseline;flex-wrap:wrap;justify-content:space-between;column-gap:.65rem;padding-top:.55rem}
+.video-credit>span:first-child{font-size:1rem;font-weight:700;letter-spacing:-.015em}
+.set-video .textlink{font-size:.94rem}
+.performance .project-heading h1{line-height:1.02}
+.performance+.liner .note-row h3{white-space:nowrap}
+@media(max-width:820px){
+  .performance .project-heading{padding-bottom:1.6rem}
+  .performance+.liner{margin-top:2.4rem}
+}
+@media(max-width:470px){
+  .video-credit>span:first-child{font-size:.95rem}
+  .set-video .textlink{gap:.24rem;font-size:.88rem;min-height:36px}
+}
+
+/* A3 score, with the first system visible on entry. */
+.score-body{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,45%);column-gap:8%;row-gap:2.5rem;align-items:start}
+.score-body .project-heading{align-self:end}
+.score-body h1 span{display:block;font-size:.56em;letter-spacing:-.055em;line-height:1.15;margin-top:.24em}
+.score-body .note-row{grid-template-columns:25% minmax(0,1fr);gap:4%;padding-block:1.28rem}
+.score-body .note-row:first-child{padding-top:0}
+.score-body .note-row:last-child{padding-bottom:0}
+.score-body .viewer{grid-area:1/2/3/3;display:flex;flex-direction:column;justify-self:center;width:min(100%,max(410px,54svh));align-self:center}
+.score-body .slides{background:white}
+.score-body .slides img{aspect-ratio:842/1191}
+.score-body .deck-tools{order:-1;margin:-.85rem 0 .6rem -.76rem}
+.score-body .lightbox{width:100vw;height:100dvh;max-height:100dvh}
+.score-body .lightbox::backdrop{background:#170f0af2}
+.score-body .zoom-stage{height:calc(100dvh - 4.2rem);overflow:auto;overscroll-behavior:contain}
+.score-body .zoom-stage img{margin:auto;object-fit:contain;width:100%;height:100%}
+.score-body .zoom-stage.magnified img{height:auto;max-width:none;width:clamp(970px,110vw,1810px)}
+.score-body .zoom-tools{max-width:700px;margin:auto;padding:.44rem 1rem 0 .4rem;gap:.4rem}
+.score-body .page-zoom{font-weight:700;font-size:.94rem;min-height:44px;padding-inline:.4rem}
+.score-body .page-zoom[aria-pressed=true]{color:var(--blush);text-decoration:underline;text-underline-offset:4px}
+@media(max-width:1100px){
+  .score-body{column-gap:5%}
+  .score-body .note-row{display:block}
+  .score-body .note-row h3{margin-bottom:.4rem}
+}
+@media(max-width:820px){
+  .score-body{display:flex;flex-direction:column;gap:2.3rem}
+  .score-body .project-heading{align-self:stretch}
+  .score-body .viewer{width:min(100%,480px)}
+}
+@media(max-width:355px){
+  .score-body .zoom-tools{gap:0;padding-inline:0 .65rem}
+  .score-body .dismiss{gap:.25rem}
+}
+.score-body .rehearsal-photos{align-items:center}
+.rehearsal-photos>div{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));width:min(100%,26rem);gap:clamp(.45rem,1.1vw,.85rem);min-width:0}
+.rehearsal-photos a{display:block;width:100%;overflow:hidden;cursor:zoom-in}
+.rehearsal-photos img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center;transition:transform .6s var(--ease)}
+.rehearsal-photos a:first-child img{object-position:50% 70%}
+.rehearsal-photos a:nth-child(3) img{object-position:center top}
+.rehearsal-photos a:hover img{transform:scale(1.035)}
+@media(max-width:1100px){
+  .score-body .rehearsal-photos h3{margin-bottom:.85rem}
+}
+
+/* Performance archive */
+.note a[data-local]{color:var(--blue);text-decoration:underline;text-underline-offset:.24em;text-decoration-thickness:1px;text-decoration-color:var(--sage)}
+.note a[data-local]:hover{text-decoration-color:currentColor}
+.note-row p .textlink{display:flex;width:fit-content;margin-top:.54rem;font-size:.95rem}
+.show-page{row-gap:clamp(2.4rem,4vw,4rem)}
+.show-page .lead{letter-spacing:-.035em;line-height:1.55;text-wrap:balance}
+.show-page .set-info{margin-top:.85rem;color:var(--muted);font-weight:400;font-size:1rem;line-height:1.58}
+.set-info span:last-child{display:block;font:700 .925rem/1.6 var(--mono);letter-spacing:.025em}
+.show-page .liner,.press-gallery{align-self:start}
+.show-page .note-row h3{white-space:nowrap}
+.press-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(.75rem,1.3vw,1.15rem);max-width:19.5rem}
+.press-open{display:block;cursor:zoom-in}
+.press-open img{display:block;width:100%;height:auto;background:var(--ink)}
+.press-open>span{display:flex;align-items:center;gap:.5rem;justify-content:space-between;min-height:2.5rem;font-weight:700;font-size:.94rem;letter-spacing:-.015em}
+.press-open .icon{width:1rem;height:1rem}
+.press-open:hover{color:var(--blue)}
+.press-view{padding:0;width:min(94vw,calc((100dvh - 5rem)*1088/1352));max-width:none;max-height:none;background:none;color:white;border-radius:0;box-shadow:none}
+.press-view::backdrop{background:#170f0af2}
+.press-view img{display:block;width:100%;height:auto}
+.press-view .zoom-tools{padding:.25rem .25rem 0;font-size:.92rem;font-weight:700;gap:.5rem}
+.press-view .zoom-tools a{text-decoration:underline;text-underline-offset:.25rem}
+.press-view :focus-visible{outline-color:white;outline-offset:1px}
+@media(max-width:1000px){
+  .show-page .note-row{display:block}
+  .show-page .note-row h3{margin-bottom:.48rem}
+}
+@media(max-width:820px){
+  .show-page{display:flex;flex-direction:column;align-items:stretch;gap:0}
+  .show-page .set-info{display:flex;flex-wrap:wrap;align-items:baseline;gap:.2rem 1rem}
+  .show-page .liner{margin-top:2.25rem}
+  .press-gallery{order:1;width:100%;margin-top:1.95rem;max-width:21rem;gap:1rem}
+}
+@media(max-width:370px){
+  .press-view .zoom-tools,.press-view .dismiss{font-size:.85rem}
+  .press-view .dismiss{gap:.26rem}
+}
+.show-page .video-play{position:absolute;bottom:.8rem;left:.8rem;width:clamp(2.45rem,4.25vw,3.5rem);background:#170f0aa6}
+.show-page .video-play:after{background:white}
+.show-page .set-video:is(:hover,:focus-visible) .video-play{background:#170f0aea}
+
+/* Short film */
+.film-page h1:has(.ko){font-size:clamp(1.95rem,3.15vw,2.92rem);letter-spacing:-.055em}
+.film-page .lead{max-width:18em}
+.film-scene{margin:0;min-width:0}
+.film-scene video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#121c28}
+.film-scene .video-credit{align-items:center;gap:.25rem 1rem}
+.film-scene .when{display:inline-block;margin-left:.38rem;letter-spacing:0}
+.film-scene .textlink{font-size:.95rem}
+@media(max-width:820px){
+  .film-page .project-heading{padding-bottom:1.65rem}
+  .film-page h1:has(.ko){font-size:clamp(1.85rem,8.6vw,3.15rem)}
+  .film-page .lead{max-width:100%}
+  .film-page+.liner{margin-top:2.1rem}
+}
+@media(max-width:480px){
+  .film-scene .video-credit{padding-top:.8rem;gap:.25rem .75rem}
+  .film-scene .video-credit>span:first-child{font-size:.95rem}
+  .film-scene .when{display:block;margin:.2rem 0 0}
+  .film-scene .textlink{font-size:.9rem}
+}
+
+/* Performance archive */
+.dj-page{row-gap:1.55rem}
+.dj-page .project-heading{align-self:end;padding-bottom:0}
+.dj-page .set-video{grid-area:1/2/3/3}
+.dj-page .lead{font-size:clamp(1rem,1.2vw,1.1rem);line-height:1.74;letter-spacing:-.018em}
+.dj-page .event-name{white-space:nowrap}
+.dj-archive{display:grid;align-items:center;gap:clamp(5px,.49vw,9px);align-self:start;width:100%;max-width:27rem}
+.dj-archive>div{min-width:0}
+.flyer-open{display:block;width:100%;cursor:zoom-in}
+.flyer-open .art-frame:after{content:"";position:absolute;inset:0;box-shadow:inset 0 0 0 1px #23160e12}
+.flyer-view{width:min(90vw,29rem,calc((100dvh - 6rem)*var(--ratio)))}
+.flyer-view .zoom-tools{padding:.55rem .1rem 0;text-align:left;line-height:1.5}
+.flyer-view .dismiss{min-height:44px}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){
+  .flyer-open{transition:transform .35s var(--ease)}
+  .flyer-open:hover{transform:translateY(-3px)}
+}
+@media(max-width:820px){
+  .dj-page .project-heading{padding-bottom:1.25rem}
+  .dj-page .lead{max-width:34rem}
+  .dj-archive{margin-bottom:2rem;gap:clamp(5px,1.7vw,9px)}
+}
+@media(max-height:470px){
+  .flyer-view .zoom-tools{font-size:.76rem;line-height:1.3}
+  .flyer-view .dismiss{font-size:.8rem;gap:.25rem}
+}
+
+  </style>
+</head>
+<body id="top">
+<template id="view-apru" data-title="APRU Quarantunes · Bogyeong Son">
+  <main class="wrap">
+    <div class="page-nav"><a class="home-link" href="?home#works" data-local><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg>Works &amp; Projects</a>
+      <button class="translate" type="button"><span class="ko" lang="en">English version</span><span class="en" lang="ko">한국어로 보기</span></button></div>
+    <div class="page-core"><div class="project-body"><div class="project-heading">
+        <p class="eyebrow"><span class="ko">연세대학교 팀 · 작사·작곡</span><span class="en" lang="en">Yonsei University · Music and lyrics</span><span class="when">2020.08</span></p>
+        <h1>APRU Quarantunes</h1>
+
+        <p class="lead"><span class="ko">각자 다른 곳에서 찍은 연주 영상을 한 곡으로 엮은 〈We’re All Heroes〉.</span><span class="en" lang="en">For “We’re All Heroes,” I brought individual performance videos together into one ensemble piece.</span></p>
+
+        <a class="textlink" target="_blank" rel="noopener noreferrer" href="https://apru.org/wp-content/uploads/2020/06/APRU-AnnualReport-2021-online-11mb-.pdf#page=47"><span class="ko">APRU 수상 기록 보기</span><span class="en" lang="en">View APRU award record</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+      </div><div class="liner"><div class="note-row"><h3><span class="ko">제작</span><span class="en" lang="en">Production</span></h3><p><span class="ko">합창과 오케스트라를 위한 곡을 쓰고 가사를 붙임. 가창자와 연주자 20여 명을 모집해 녹음 일정을 조율하고 음원을 녹음함.</span><span class="en" lang="en">I wrote the music and lyrics, recruited around 20 singers and instrumentalists, coordinated their schedules and recorded the piece with them.</span></p></div>
+<div class="note-row"><h3><span class="ko">영상 편집</span><span class="en" lang="en">Video editing</span></h3><p><span class="ko">참여자들이 각자 촬영한 영상을 녹음에 맞춰 편집하고 연세대학교 팀으로 출품함.</span><span class="en" lang="en">I edited the performers’ individual videos to the recording and submitted the entry on behalf of the Yonsei University team.</span></p></div>
+<div class="note-row"><h3><span class="ko">수상</span><span class="en" lang="en">Award</span></h3><p><span class="ko">환태평양대학협회(APRU) 주최 국제 학생 음악 공모전 〈Quarantunes〉 특별상 수상.</span><span class="en" lang="en">Received a Special Prize in the APRU Quarantunes Student Music Competition.</span></p></div></div></div></div>
+    <div class="bottom-nav">
+      <a class="home-link" href="?home#works" data-local><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg><span class="ko">목록으로</span><span class="en" lang="en">Back to list</span></a>
+      <a href="?project=hearts" class="next-piece" data-local><span>Hearts2Hearts</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+    </div>
+  </main>
+  <footer><div class="wrap"><a href="?home" data-local class="byline">Bogyeong Son</a><a class="mail-link" href="mailto:xenex1004@naver.com"><svg aria-hidden="true" class="icon"><path d="M2.5 5h19v14h-19ZM3 5.5l9 7 9-7"/></svg>xenex1004@naver.com</a></div></footer>
+</template>
+<template id="view-dj" data-title="DJ Performance · Bogyeong Son">
+  <main class="wrap">
+    <div class="page-nav"><a class="home-link" href="?home#works" data-local><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg>Works &amp; Projects</a>
+      <button class="translate" type="button"><span class="ko" lang="en">English version</span><span class="en" lang="ko">한국어로 보기</span></button></div>
+    <div class="page-core"><div class="proposal performance dj-page"><div class="project-heading">
+        <p class="eyebrow"><span class="ko">DJ · 선곡 및 공연</span><span class="en" lang="en">DJ · Selection and performance</span><span class="when"><span class="ko">2026.01 – 현재</span><span class="en" lang="en">2026.01 – Present</span></span></p>
+        <h1>DJ Performance</h1>
+
+        <p class="lead"><span class="ko">덥스텝을 비롯한 베이스 음악을 플레이하며 제주도에서 열린 Mushroom 행사와 darkLIGHT × DnB Seoul 행사 등 베이스 신을 비롯하여 Subdued 등 패션 브랜드 행사에서 활발히 활동 중</span><span class="en" lang="en">DJ sets spanning dubstep and other bass genres, from bass music events like Mushroom in Jeju and darkLIGHT × DnB Seoul to fashion events for brands such as Subdued.</span></p>
+
+
+      </div><div class="dj-archive" style="grid-template-columns:0.72597fr 0.78889fr 0.50651fr 0.75054fr 0.79819fr 0.79634fr"><div>
+      <button type="button" class="flyer-open" aria-haspopup="dialog" aria-controls="flyer-lioness">
+        <span class="art-frame" style="aspect-ratio:355/489"><img src="https://bogyeong-son.prime-lion-1228.chatgpt.site/assets/flyers/lioness.webp" alt="" loading="lazy" width="359" height="782" style="width:101.12676%;left:0.00000%;top:-20.44990%"></span><span class="sr-only">Lioness · Lion Seoul <span class="ko">플라이어 확대</span><span class="en" lang="en">View flyer</span></span>
+      </button>
+      <dialog id="flyer-lioness" class="press-view flyer-view" aria-labelledby="title-lioness" style="--ratio:355/489">
+        <span class="art-frame" style="aspect-ratio:355/489"><img src="https://bogyeong-son.prime-lion-1228.chatgpt.site/assets/flyers/lioness.webp" alt="" loading="lazy" width="359" height="782" style="width:101.12676%;left:0.00000%;top:-20.44990%"></span>
+        <div class="zoom-tools">
+          <span id="title-lioness">Lioness · Lion Seoul</span>
+          <button type="button" class="dismiss" autofocus><span class="ko">닫기</span><span class="en" lang="en">Close</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 5 14 14m0-14L5 19"/></svg></button>
+        </div>
+      </dialog>
+    </div><div>
+      <button type="button" class="flyer-open" aria-haspopup="dialog" aria-controls="flyer-cakeshop">
+        <span class="art-frame" style="aspect-ratio:355/450"><img src="https://bogyeong-son.prime-lion-1228.chatgpt.site/assets/flyers/cakeshop.webp" alt="" loading="lazy" width="359" height="782" style="width:101.12676%;left:0.00000%;top:-31.55556%"></span><span class="sr-only">darkLIGHT × DnB Seoul <span class="ko">플라이어 확대</span><span class="en" lang="en">View flyer</span></span>
+      </button>
+      <dialog id="flyer-cakeshop" class="press-view flyer-view" aria-labelledby="title-cakeshop" style="--ratio:355/450">
+        <span class="art-frame" style="aspect-ratio:355/450"><img src="https://bogyeong-son.prime-lion-1228.chatgpt.site/assets/flyers/cakeshop.webp" alt="" loading="lazy" width="359" height="782" style="width:101.12676%;left:0.00000%;top:-31.55556%"></span>
+        <div class="zoom-tools">
+          <span id="title-cakeshop">darkLIGHT × DnB Seoul</span>
+          <button type="button" class="dismiss" autofocus><span class="ko">닫기</span><span class="en" lang="en">Close</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 5 14 14m0-14L5 19"/></svg></button>
+        </div>
+      </dialog>
+    </div><div>
+      <button type="button" class="flyer-open" aria-haspopup="dialog" aria-controls="flyer-mushroom-jeju">
+        <span class="art-frame" style="aspect-ratio:350/691"><img src="https://bogyeong-son.prime-lion-1228.chatgpt.site/assets/flyers/mushroom-jeju.webp" alt="" loading="lazy" width="359" height="782" style="width:102.57143%;left:-1.14286%;top:-1.73661%"></span><span class="sr-only">Mushroom Jeju · Deep Roots <span class="ko">플라이어 확대</span><span class="en" lang="en">View flyer</span></span>
+      </button>
+      <dialog id="flyer-mushroom-jeju" class="press-view flyer-view" aria-labelledby="title-mushroom-jeju" style="--ratio:350/691">
+        <span class="art-frame" style="aspect-ratio:350/691"><img src="https://bogyeong-son.prime-lion-1228.chatgpt.site/assets/flyers/mushroom-jeju.webp" alt="" loading="lazy" width="359" height="782" style="width:102.57143%;left:-1.14286%;top:-1.73661%"></span>
+        <div class="zoom-tools">
+          <span id="title-mushroom-jeju">Mushroom Jeju · Deep Roots</span>
+          <button type="button" class="dismiss" autofocus><span class="ko">닫기</span><span class="en" lang="en">Close</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 5 14 14m0-14L5 19"/></svg></button>
+        </div>
+      </dialog>
+    </div><div>
+      <button type="button" class="flyer-open" aria-haspopup="dialog" aria-controls="flyer-yonsei">
+        <span class="art-frame" style="aspect-ratio:346/461"><img src="https://bogyeong-son.prime-lion-1228.chatgpt.site/assets/flyers/yonsei.webp" alt="" loading="lazy" width="359" height="782" style="width:103.75723%;left:-1.44509%;top:-27.76573%"></span><span class="sr-only"><span class="ko">연세대학교 대동제</span><span class="en" lang="en">Yonsei University Festival</span> <span class="ko">플라이어 확대</span><span class="en" lang="en">View flyer</span></span>
+      </button>
+      <dialog id="flyer-yonsei" class="press-view flyer-view" aria-labelledby="title-yonsei" style="--ratio:346/461">
+        <span class="art-frame" style="aspect-ratio:346/461"><img src="https://bogyeong-son.prime-lion-1228.chatgpt.site/assets/flyers/yonsei.webp" alt="" loading="lazy" width="359" height="782" style="width:103.75723%;left:-1.44509%;top:-27.76573%"></span>
+        <div class="zoom-tools">
+          <span id="title-yonsei"><span class="ko">연세대학교 대동제</span><span class="en" lang="en">Yonsei University Festival</span></span>
+          <button type="button" class="dismiss" autofocus><span class="ko">닫기</span><span class="en" lang="en">Close</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 5 14 14m0-14L5 19"/></svg></button>
+        </div>
+      </dialog>
+    </div><div>
+      <button type="button" class="flyer-open" aria-haspopup="dialog" aria-controls="flyer-basscamp">
+        <span class="art-frame" style="aspect-ratio:352/441"><img src="https://bogyeong-son.prime-lion-1228.chatgpt.site/assets/flyers/basscamp.webp" alt="" loading="lazy" width="359" height="782" style="width:101.98864%;left:-0.56818%;top:-31.29252%"></span><span class="sr-only">BASSCAMP · Dubstep <span class="ko">플라이어 확대</span><span class="en" lang="en">View flyer</span></span>
+      </button>
+      <dialog id="flyer-basscamp" class="press-view flyer-view" aria-labelledby="title-basscamp" style="--ratio:352/441">
+        <span class="art-frame" style="aspect-ratio:352/441"><img src="https://bogyeong-son.prime-lion-1228.chatgpt.site/assets/flyers/basscamp.webp" alt="" loading="lazy" width="359" height="782" style="width:101.98864%;left:-0.56818%;top:-31.29252%"></span>
+        <div class="zoom-tools">
+          <span id="title-basscamp">BASSCAMP · Dubstep</span>
+          <button type="button" class="dismiss" autofocus><span class="ko">닫기</span><span class="en" lang="en">Close</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 5 14 14m0-14L5 19"/></svg></button>
+        </div>
+      </dialog>
+    </div><div>
+      <button type="button" class="flyer-open" aria-haspopup="dialog" aria-controls="flyer-p2p">
+        <span class="art-frame" style="aspect-ratio:348/437"><img src="https://bogyeong-son.prime-lion-1228.chatgpt.site/assets/flyers/p2p.webp" alt="" loading="lazy" width="359" height="782" style="width:103.16092%;left:-0.86207%;top:-32.49428%"></span><span class="sr-only">P2P · BASSCAMP × NSW <span class="ko">플라이어 확대</span><span class="en" lang="en">View flyer</span></span>
+      </button>
+      <dialog id="flyer-p2p" class="press-view flyer-view" aria-labelledby="title-p2p" style="--ratio:348/437">
+        <span class="art-frame" style="aspect-ratio:348/437"><img src="https://bogyeong-son.prime-lion-1228.chatgpt.site/assets/flyers/p2p.webp" alt="" loading="lazy" width="359" height="782" style="width:103.16092%;left:-0.86207%;top:-32.49428%"></span>
+        <div class="zoom-tools">
+          <span id="title-p2p">P2P · BASSCAMP × NSW</span>
+          <button type="button" class="dismiss" autofocus><span class="ko">닫기</span><span class="en" lang="en">Close</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 5 14 14m0-14L5 19"/></svg></button>
+        </div>
+      </dialog>
+    </div></div><a class="set-video" href="https://www.youtube.com/watch?v=gIDJ3hQzjeA" target="_blank" rel="noopener noreferrer">
+    <span class="video-still" style="background-image:url('https://bogyeong-son.prime-lion-1228.chatgpt.site/assets/indeks-media.jpg'),var(--cover)">
+      <span class="video-play" aria-hidden="true"></span>
+      <span class="video-duration">47:23</span>
+    </span>
+    <span class="video-credit"><span>INDEKS MEDIA · Dubstep Live Set</span><span class="textlink"><span class="ko">YouTube에서 보기</span><span class="en" lang="en">Watch on YouTube</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></span></span>
+  </a></div></div>
+    <div class="bottom-nav">
+      <a class="home-link" href="?home#works" data-local><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg><span class="ko">목록으로</span><span class="en" lang="en">Back to list</span></a>
+      <a href="?project=remix" class="next-piece" data-local><span>Remixes</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+    </div>
+  </main>
+  <footer><div class="wrap"><a href="?home" data-local class="byline">Bogyeong Son</a><a class="mail-link" href="mailto:xenex1004@naver.com"><svg aria-hidden="true" class="icon"><path d="M2.5 5h19v14h-19ZM3 5.5l9 7 9-7"/></svg>xenex1004@naver.com</a></div></footer>
+</template>
+<template id="view-film" data-title="단편영화 〈톱니〉 · Bogyeong Son">
+  <main class="wrap">
+    <div class="page-nav"><a class="home-link" href="?home#works" data-local><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg>Works &amp; Projects</a>
+      <button class="translate" type="button"><span class="ko" lang="en">English version</span><span class="en" lang="ko">한국어로 보기</span></button></div>
+    <div class="page-core"><div class="proposal film-page"><div class="project-heading">
+        <p class="eyebrow"><span class="ko">영화음악</span><span class="en" lang="en">Film score</span><span class="when">2022.08</span></p>
+        <h1><span class="ko">단편영화 〈톱니〉</span><span class="en" lang="en">톱니 · Short Film</span></h1>
+
+        <p class="lead"><span class="ko">마이안 감독의 단편영화에서 음악감독을 맡음.</span><span class="en" lang="en">Music director for the short film directed by Ma Lee An.</span></p>
+
+
+      </div><figure class="film-scene">
+    <video controls playsinline preload="none" poster="https://bogyeong-son.prime-lion-1228.chatgpt.site/assets/topni-still.jpg" width="1280" height="720" aria-labelledby="scene-label">
+      <source src="https://bogyeong-son.prime-lion-1228.chatgpt.site/assets/topni-scene.mp4" type="video/mp4">
+      <a href="https://drive.google.com/file/d/1E2em8BQfOvKyVeIdj3wEobFiFX8XhLjP/view?usp=drivesdk" target="_blank" rel="noopener noreferrer"><span class="ko">가편집본 전체 보기</span><span class="en" lang="en">Watch full rough cut</span></a>
+    </video>
+    <figcaption class="video-credit">
+      <span id="scene-label"><span class="ko">가편집본 발췌</span><span class="en" lang="en">Rough cut excerpt</span> <span class="when">11:46–11:59</span></span>
+      <a class="textlink" href="https://drive.google.com/file/d/1E2em8BQfOvKyVeIdj3wEobFiFX8XhLjP/view?usp=drivesdk" target="_blank" rel="noopener noreferrer"><span class="ko">가편집본 전체 보기</span><span class="en" lang="en">Watch full rough cut</span></a>
+    </figcaption>
+  </figure></div><div class="liner"><div class="note-row"><h3><span class="ko">출품</span><span class="en" lang="en">Submissions</span></h3><p><span class="ko">서울독립영화제 및 선댄스영화제 출품작.</span><span class="en" lang="en">The film was submitted to the Seoul Independent Film Festival and the Sundance Film Festival.</span></p></div></div></div>
+    <div class="bottom-nav">
+      <a class="home-link" href="?home#works" data-local><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg><span class="ko">목록으로</span><span class="en" lang="en">Back to list</span></a>
+      <a href="?project=apru" class="next-piece" data-local><span>APRU Quarantunes</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+    </div>
+  </main>
+  <footer><div class="wrap"><a href="?home" data-local class="byline">Bogyeong Son</a><a class="mail-link" href="mailto:xenex1004@naver.com"><svg aria-hidden="true" class="icon"><path d="M2.5 5h19v14h-19ZM3 5.5l9 7 9-7"/></svg>xenex1004@naver.com</a></div></footer>
+</template>
+<template id="view-gold-rush" data-title="Gold Rush for Wind Ensemble · Bogyeong Son">
+  <main class="wrap">
+    <div class="page-nav"><a class="home-link" href="?home#works" data-local><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg>Works &amp; Projects</a>
+      <button class="translate" type="button"><span class="ko" lang="en">English version</span><span class="en" lang="ko">한국어로 보기</span></button></div>
+    <div class="page-core"><div class="score-body"><div class="project-heading">
+        <p class="eyebrow"><span class="ko">UC Berkeley Wind Ensemble · 작곡</span><span class="en" lang="en">UC Berkeley Wind Ensemble · Composer</span><span class="when">2024.05</span></p>
+        <h1><span style="display:inline;font:inherit;letter-spacing:inherit;margin:0">Gold Rush</span> <span>for Wind Ensemble</span></h1>
+
+        <p class="lead"><span class="ko">온음음계를 바탕으로 쓴 약 3분 길이의 관악합주곡. UC Berkeley Wind Ensemble 단원 40여 명과 함께 리허설을 진행함.</span><span class="en" lang="en">I wrote this three-minute piece for winds using the whole-tone scale and rehearsed it with around 40 musicians from the UC Berkeley Wind Ensemble.</span></p>
+        <a class="textlink" target="_blank" rel="noopener noreferrer" href="https://bogyeong-son.prime-lion-1228.chatgpt.site/assets/decks/gold-rush.pdf"><span class="ko">전체 악보 PDF 열기</span><span class="en" lang="en">Open full score PDF</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+
+      </div><div class="viewer" data-count="14" data-start="3" role="group" aria-label="Gold Rush for Wind Ensemble">
+      <div class="slides" tabindex="0">
+        <img src="https://bogyeong-son.prime-lion-1228.chatgpt.site/assets/decks/gold-rush/01.png" width="2000" height="2828" alt="01 · 표지" data-en="01 · Cover" loading="lazy" decoding="async">
+        <img src="https://bogyeong-son.prime-lion-1228.chatgpt.site/assets/decks/gold-rush/02.png" width="2000" height="2828" alt="02 · 악기 편성" data-en="02 · Instrumentation" loading="lazy" decoding="async">
+        <img src="https://bogyeong-son.prime-lion-1228.chatgpt.site/assets/decks/gold-rush/03.png" width="2000" height="2828" alt="03 · 총보" data-en="03 · Full score" loading="eager" decoding="async">
+        <img src="https://bogyeong-son.prime-lion-1228.chatgpt.site/assets/decks/gold-rush/04.png" width="2000" height="2828" alt="04 · 총보" data-en="04 · Full score" loading="lazy" decoding="async">
+        <img src="https://bogyeong-son.prime-lion-1228.chatgpt.site/assets/decks/gold-rush/05.png" width="2000" height="2828" alt="05 · 총보" data-en="05 · Full score" loading="lazy" decoding="async">
+        <img src="https://bogyeong-son.prime-lion-1228.chatgpt.site/assets/decks/gold-rush/06.png" width="2000" height="2828" alt="06 · 총보" data-en="06 · Full score" loading="lazy" decoding="async">
+        <img src="https://bogyeong-son.prime-lion-1228.chatgpt.site/assets/decks/gold-rush/07.png" width="2000" height="2828" alt="07 · 총보" data-en="07 · Full score" loading="lazy" decoding="async">
+        <img src="https://bogyeong-son.prime-lion-1228.chatgpt.site/assets/decks/gold-rush/08.png" width="2000" height="2828" alt="08 · 총보" data-en="08 · Full score" loading="lazy" decoding="async">
+        <img src="https://bogyeong-son.prime-lion-1228.chatgpt.site/assets/decks/gold-rush/09.png" width="2000" height="2828" alt="09 · 총보" data-en="09 · Full score" loading="lazy" decoding="async">
+        <img src="https://bogyeong-son.prime-lion-1228.chatgpt.site/assets/decks/gold-rush/10.png" width="2000" height="2828" alt="10 · 총보" data-en="10 · Full score" loading="lazy" decoding="async">
+        <img src="https://bogyeong-son.prime-lion-1228.chatgpt.site/assets/decks/gold-rush/11.png" width="2000" height="2828" alt="11 · 총보" data-en="11 · Full score" loading="lazy" decoding="async">
+        <img src="https://bogyeong-son.prime-lion-1228.chatgpt.site/assets/decks/gold-rush/12.png" width="2000" height="2828" alt="12 · 총보" data-en="12 · Full score" loading="lazy" decoding="async">
+        <img src="https://bogyeong-son.prime-lion-1228.chatgpt.site/assets/decks/gold-rush/13.png" width="2000" height="2828" alt="13 · 총보" data-en="13 · Full score" loading="lazy" decoding="async">
+        <img src="https://bogyeong-son.prime-lion-1228.chatgpt.site/assets/decks/gold-rush/14.png" width="2000" height="2828" alt="14 · 총보" data-en="14 · Full score" loading="lazy" decoding="async">
+      </div>
+      <div class="deck-tools">
+        <div class="pages"><button type="button" class="prev-page"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg><span class="sr-only"><span class="ko">이전 쪽</span><span class="en" lang="en">Previous page</span></span></button>
+      <span class="counter" aria-live="polite">03 / 14</span>
+      <button type="button" class="next-page"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg><span class="sr-only"><span class="ko">다음 쪽</span><span class="en" lang="en">Next page</span></span></button></div>
+        <span class="slide-label"></span>
+        <button class="enlarge" type="button" aria-haspopup="dialog"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg><span class="ko">크게 보기</span><span class="en" lang="en">Enlarge</span></button>
+      </div>
+      <dialog class="lightbox" aria-label="Gold Rush for Wind Ensemble">
+        <div class="zoom-stage"><img alt="" width="2000" height="2828"></div>
+        <div class="zoom-tools"><div class="pages"><button type="button" class="prev-page"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg><span class="sr-only"><span class="ko">이전 쪽</span><span class="en" lang="en">Previous page</span></span></button>
+      <span class="counter" aria-live="polite">03 / 14</span>
+      <button type="button" class="next-page"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg><span class="sr-only"><span class="ko">다음 쪽</span><span class="en" lang="en">Next page</span></span></button></div><button type="button" class="page-zoom" aria-pressed="false"><span class="ko">확대</span><span class="en" lang="en">Zoom</span></button>
+        <button class="dismiss" type="button" autofocus><span class="ko">닫기</span><span class="en" lang="en">Close</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 5 14 14m0-14L5 19"/></svg></button></div>
+      </dialog>
+    </div><div class="liner"><div class="note-row"><h3><span class="ko">악기 편성</span><span class="en" lang="en">Instrumentation</span></h3><p><span class="ko">목관과 금관에 더블베이스와 팀파니를 더하고, 타악기 연주자 5명이 봉고, 비브라폰, 마림바 등 여러 악기를 나눠 연주하도록 구성함.</span><span class="en" lang="en">I scored the piece for woodwinds and brass with double bass, timpani and five percussionists covering instruments including bongos, vibraphone and marimba.</span></p></div>
+<div class="note-row"><h3><span class="ko">리허설</span><span class="en" lang="en">Rehearsal</span></h3><p><span class="ko">첫 합주에서 단원들의 호흡이 어긋나는 구간을 악보에 표시함. 다시 맞춰 볼 부분을 추려 영어로 피드백을 전달하고, 같은 구간을 반복하며 구상했던 소리와 실제 합주를 비교함.</span><span class="en" lang="en">At the first rehearsal, I marked passages where the ensemble had trouble staying together. I gave the musicians feedback in English and listened to the same passages again to compare the result with the sound I had in mind.</span></p></div><div class="note-row rehearsal-photos" id="rehearsal"><h3><span class="ko">연주 현장</span><span class="en" lang="en">In rehearsal</span></h3>
+      <div><a href="https://bogyeong-son.prime-lion-1228.chatgpt.site/assets/gold-rush-stand.webp" target="_blank" rel="noopener">
+      <img src="https://bogyeong-son.prime-lion-1228.chatgpt.site/assets/gold-rush-stand.webp" alt="" loading="lazy"><span class="sr-only"><span class="ko">빨간 펜으로 메모한 파트보와 연습실 타악기</span><span class="en" lang="en">Part marked in red with percussion in the background</span></span></a>
+        <a href="https://bogyeong-son.prime-lion-1228.chatgpt.site/assets/gold-rush-euphonium.webp" target="_blank" rel="noopener">
+      <img src="https://bogyeong-son.prime-lion-1228.chatgpt.site/assets/gold-rush-euphonium.webp" alt="" loading="lazy"><span class="sr-only"><span class="ko">유포니움 파트보에 적힌 음표 표기 관련 메모</span><span class="en" lang="en">A player’s note about enharmonic spelling in the euphonium part</span></span></a>
+        <a href="https://bogyeong-son.prime-lion-1228.chatgpt.site/assets/gold-rush-notes.webp" target="_blank" rel="noopener">
+      <img src="https://bogyeong-son.prime-lion-1228.chatgpt.site/assets/gold-rush-notes.webp" alt="" loading="lazy"><span class="sr-only"><span class="ko">연주자의 손글씨가 남은 Gold Rush 악보</span><span class="en" lang="en">A player’s handwritten notes on Gold Rush</span></span></a>
+        <a href="https://bogyeong-son.prime-lion-1228.chatgpt.site/assets/gold-rush-funny.webp" target="_blank" rel="noopener">
+      <img src="https://bogyeong-son.prime-lion-1228.chatgpt.site/assets/gold-rush-funny.webp" alt="" loading="lazy"><span class="sr-only"><span class="ko">악보에 적힌 ‘funny’와 웃는 얼굴</span><span class="en" lang="en">A handwritten “funny” and a smile on the score</span></span></a></div></div></div></div></div>
+    <div class="bottom-nav">
+      <a class="home-link" href="?home#works" data-local><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg><span class="ko">목록으로</span><span class="en" lang="en">Back to list</span></a>
+      <a href="?project=film" class="next-piece" data-local><span><span class="ko">단편영화 〈톱니〉</span><span class="en" lang="en">톱니 · Short Film</span></span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+    </div>
+  </main>
+  <footer><div class="wrap"><a href="?home" data-local class="byline">Bogyeong Son</a><a class="mail-link" href="mailto:xenex1004@naver.com"><svg aria-hidden="true" class="icon"><path d="M2.5 5h19v14h-19ZM3 5.5l9 7 9-7"/></svg>xenex1004@naver.com</a></div></footer>
+</template>
+<template id="view-hearts" data-title="Hearts2Hearts · Bogyeong Son">
+  <main class="wrap">
+    <div class="page-nav"><a class="home-link" href="?home#works" data-local><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg>Works &amp; Projects</a>
+      <button class="translate" type="button"><span class="ko" lang="en">English version</span><span class="en" lang="ko">한국어로 보기</span></button></div>
+    <div class="page-core"><div class="proposal"><div class="project-heading">
+        <p class="eyebrow"><span class="ko">개인 기획안 · A&amp;R</span><span class="en" lang="en">Independent proposal · A&amp;R</span></p>
+        <h1>Hearts2Hearts</h1>
+        <p class="book-title"><span class="ko">차기 타이틀곡 기획안</span><span class="en" lang="en">Title track proposal</span></p>
+        <p class="lead"><span class="ko">멤버들이 주고받는 짧은 대사가 끝나는 순간, 화면이 바뀌고 후렴이 시작된다.</span><span class="en" lang="en">The members trade a few lines. As the chorus hits, the scene changes.</span></p>
+        <a class="textlink" target="_blank" rel="noopener noreferrer" href="https://bogyeong-son.prime-lion-1228.chatgpt.site/assets/decks/hearts.pdf?v=31"><span class="ko">기획안 PDF 열기</span><span class="en" lang="en">Open PDF in Korean</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+
+      </div><div class="viewer" data-count="14" role="group" aria-label="Hearts2Hearts">
+      <div class="slides" tabindex="0">
+        <img src="https://bogyeong-son.prime-lion-1228.chatgpt.site/assets/decks/hearts/01.jpg?v=31" width="1440" height="810" alt="01 · 표지" data-en="01 · Cover" loading="eager" decoding="async">
+        <img src="https://bogyeong-son.prime-lion-1228.chatgpt.site/assets/decks/hearts/02.jpg?v=31" width="1440" height="810" alt="02 · 아티스트 분석" data-en="02 · Artist analysis" loading="lazy" decoding="async">
+        <img src="https://bogyeong-son.prime-lion-1228.chatgpt.site/assets/decks/hearts/03.jpg?v=31" width="1440" height="810" alt="03 · ONE MORE · 콘셉트" data-en="03 · ONE MORE · Concept" loading="lazy" decoding="async">
+        <img src="https://bogyeong-son.prime-lion-1228.chatgpt.site/assets/decks/hearts/04.jpg?v=31" width="1440" height="810" alt="04 · RUDE! 숏폼 사례" data-en="04 · RUDE! short videos" loading="lazy" decoding="async">
+        <img src="https://bogyeong-son.prime-lion-1228.chatgpt.site/assets/decks/hearts/05.jpg?v=31" width="1440" height="810" alt="05 · Telephone" data-en="05 · Telephone" loading="lazy" decoding="async">
+        <img src="https://bogyeong-son.prime-lion-1228.chatgpt.site/assets/decks/hearts/06.jpg?v=31" width="1440" height="810" alt="06 · Pretty Ugly" data-en="06 · Pretty Ugly" loading="lazy" decoding="async">
+        <img src="https://bogyeong-son.prime-lion-1228.chatgpt.site/assets/decks/hearts/07.jpg?v=31" width="1440" height="810" alt="07 · 4×4 하이퍼팝" data-en="07 · Hyperpop in 4/4" loading="lazy" decoding="async">
+        <img src="https://bogyeong-son.prime-lion-1228.chatgpt.site/assets/decks/hearts/08.jpg?v=31" width="1440" height="810" alt="08 · 음악 레퍼런스" data-en="08 · Music references" loading="lazy" decoding="async">
+        <img src="https://bogyeong-son.prime-lion-1228.chatgpt.site/assets/decks/hearts/09.jpg?v=31" width="1440" height="810" alt="09 · 곡 구성과 프로덕션" data-en="09 · Song structure and production" loading="lazy" decoding="async">
+        <img src="https://bogyeong-son.prime-lion-1228.chatgpt.site/assets/decks/hearts/10.jpg?v=31" width="1440" height="810" alt="10 · 송 브리프" data-en="10 · Song brief" loading="lazy" decoding="async">
+        <img src="https://bogyeong-son.prime-lion-1228.chatgpt.site/assets/decks/hearts/11.jpg?v=31" width="1440" height="810" alt="11 · 데모 선정 기준" data-en="11 · Demo selection criteria" loading="lazy" decoding="async">
+        <img src="https://bogyeong-son.prime-lion-1228.chatgpt.site/assets/decks/hearts/12.jpg?v=31" width="1440" height="810" alt="12 · 비주얼 무드" data-en="12 · Visual mood" loading="lazy" decoding="async">
+        <img src="https://bogyeong-son.prime-lion-1228.chatgpt.site/assets/decks/hearts/13.jpg?v=31" width="1440" height="810" alt="13 · 콘텐츠 활용과 검증" data-en="13 · Content and testing" loading="lazy" decoding="async">
+        <img src="https://bogyeong-son.prime-lion-1228.chatgpt.site/assets/decks/hearts/14.jpg?v=31" width="1440" height="810" alt="14 · 마침" data-en="14 · Closing" loading="lazy" decoding="async">
+      </div>
+      <div class="deck-tools">
+        <div class="pages"><button type="button" class="prev-page" disabled><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg><span class="sr-only"><span class="ko">이전 장</span><span class="en" lang="en">Previous slide</span></span></button>
+      <span class="counter" aria-live="polite">01 / 14</span>
+      <button type="button" class="next-page"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg><span class="sr-only"><span class="ko">다음 장</span><span class="en" lang="en">Next slide</span></span></button></div>
+        <span class="slide-label"></span>
+        <button class="enlarge" type="button" aria-haspopup="dialog"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg><span class="ko">크게 보기</span><span class="en" lang="en">Enlarge</span></button>
+      </div>
+      <dialog class="lightbox" aria-label="Hearts2Hearts">
+        <div class="zoom-stage"><img alt="" width="1440" height="810"></div>
+        <div class="zoom-tools"><div class="pages"><button type="button" class="prev-page" disabled><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg><span class="sr-only"><span class="ko">이전 장</span><span class="en" lang="en">Previous slide</span></span></button>
+      <span class="counter" aria-live="polite">01 / 14</span>
+      <button type="button" class="next-page"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg><span class="sr-only"><span class="ko">다음 장</span><span class="en" lang="en">Next slide</span></span></button></div>
+        <button class="dismiss" type="button" autofocus><span class="ko">닫기</span><span class="en" lang="en">Close</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 5 14 14m0-14L5 19"/></svg></button></div>
+      </dialog>
+    </div></div><div class="liner"><div class="note-row"><h3><span class="ko">출발점</span><span class="en" lang="en">Starting point</span></h3><p><span class="ko">〈RUDE!〉를 활용한 숏폼에서 표정만 바꾸는 영상과 스텔라의 전화 대사에 맞춰 메이크업을 전환하는 영상을 비교함. 같은 곡에서도 서로 다른 장면이 만들어지는 이유에 주목함.</span><span class="en" lang="en">I compared two ways fans used “RUDE!” in short videos. Some switched facial expressions on a single word. Others lip-synced to Stella’s phone call and cut to a new look.</span></p></div>
+<div class="note-row"><h3><span class="ko">곡의 전개</span><span class="en" lang="en">Song structure</span></h3><p><span class="ko">〈Telephone〉의 통화 장면과 〈Pretty Ugly〉의 질문형 도입부를 참고해 멤버들이 한마디씩 주고받는 훅을 제안함. 마지막 대사 뒤로 하이퍼팝 신스와 댄스 비트가 들어오며 멤버들의 밝은 고음이 드러나는 구성.</span><span class="en" lang="en">Taking cues from the phone call in “Telephone” and the opening question of “Pretty Ugly,” I proposed a call-and-response hook. Hyperpop synths and a dance beat enter after the last line, leaving room for the group’s bright upper register.</span></p></div>
+<div class="note-row"><h3><span class="ko">데모 비교안</span><span class="en" lang="en">Demo comparison</span></h3><p><span class="ko">대사 길이와 후렴 진입 시점이 다른 두 버전을 비교해 기억에 남는 구간과 따라 하고 싶은 동작을 확인하는 방식 제안.</span><span class="en" lang="en">I proposed comparing two versions with different dialogue lengths and chorus entries, asking listeners which moment they remembered and what they wanted to imitate.</span></p></div></div></div>
+    <div class="bottom-nav">
+      <a class="home-link" href="?home#works" data-local><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg><span class="ko">목록으로</span><span class="en" lang="en">Back to list</span></a>
+      <a href="?project=lightsum" class="next-piece" data-local><span>LIGHTSUM 《2P》</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+    </div>
+  </main>
+  <footer><div class="wrap"><a href="?home" data-local class="byline">Bogyeong Son</a><a class="mail-link" href="mailto:xenex1004@naver.com"><svg aria-hidden="true" class="icon"><path d="M2.5 5h19v14h-19ZM3 5.5l9 7 9-7"/></svg>xenex1004@naver.com</a></div></footer>
+</template>
+<template id="view-index" data-title="손보경 | A&R 포트폴리오">
+<svg width="0" height="0" class="sprites" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-4.7-4.7L12 15l4.7-4.7M4 15.5v3A1.5 1.5 0 0 0 5.5 20h13a1.5 1.5 0 0 0 1.5-1.5v-3"/></symbol>
+    <symbol id="mail" viewBox="0 0 24 24"><rect x="2.4" y="4.5" width="19.2" height="15" rx="2.8"/><path d="m3.2 6.2 7.5 6a2 2 0 0 0 2.6 0l7.5-6"/></symbol>
+    <symbol id="document" viewBox="0 0 24 24"><path d="M13.5 2.5H6a2 2 0 0 0-2 2v15a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9Z"/><path d="M13 2.7V8a1 1 0 0 0 1 1h5.7M8 13.2h8M8 17h5"/></symbol>
+    <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+  </defs>
+</svg>
+<a class="skip" href="#about"><span class="ko">본문으로 이동</span><span class="en">Skip to profile</span></a>
+<main>
+  <div class="hero">
+    <div class="wrap cover">
+      <div class="intro">
+        <p class="kicker">A&amp;R</p>
+        <h1><span class="name" lang="ko">손보경</span><span class="roman" lang="en">Bogyeong Son</span></h1>
+        <div class="actions">
+          <a class="action" id="quick-cv" target="_blank" rel="noopener" href="https://bogyeong-son.prime-lion-1228.chatgpt.site/assets/Bogyeong-Son-KR.pdf?v=36" download><svg class="icon" aria-hidden="true"><use href="#download"/></svg>Resume</a>
+          <button type="button" id="contact" class="action" aria-haspopup="dialog" aria-controls="email"><svg class="icon" aria-hidden="true"><use href="#mail"/></svg>Contact</button>
+        </div>
+      </div>
+      <div class="art" aria-hidden="true">
+        <svg class="arc arc-back" viewBox="0 0 1300 1000" fill="none" aria-hidden="true">
+          <path pathLength="1" d="M5 486a645 166 0 0 1 1290 0" />
+        </svg>
+        <div class="orb-shadow"></div>
+        <div class="platter">
+          <div class="fallback-disc">
+            <img class="disc" src="https://bogyeong-son.prime-lion-1228.chatgpt.site/assets/disc.png" alt="" fetchpriority="high">
+            <span class="rim"></span>
+          </div>
+          <canvas class="record" aria-hidden="true"></canvas>
+        </div>
+        <svg class="arc arc-front" viewBox="0 0 1300 1000" fill="none" aria-hidden="true">
+          <defs>
+            <linearGradient id="filament" x1="0%" x2="100%">
+              <stop stop-color="currentColor" stop-opacity=".52"/>
+              <stop offset=".22" stop-color="currentColor" stop-opacity=".4"/>
+              <stop offset=".46" stop-color="#fffaf3"/>
+              <stop offset=".63" stop-color="#fffaf3"/>
+              <stop offset=".86" stop-color="currentColor" stop-opacity=".44"/>
+              <stop offset="1" stop-color="currentColor" stop-opacity=".52"/>
+            </linearGradient>
+          </defs>
+          <path pathLength="1" stroke="url(#filament)" d="M1295 486a645 166 0 0 1-1290 0"/>
+        </svg>
+      </div>
+    </div>
+  </div>
+  <div class="wrap body">
+    <section id="about">
+      <div class="about-title">
+        <h2>About Me</h2>
+        <img class="portrait" src="https://bogyeong-son.prime-lion-1228.chatgpt.site/assets/bogyeong-son.webp" width="354" height="472" alt="손보경 · Bogyeong Son">
+        <button class="translate" type="button"><span class="ko" lang="en">English version</span><span class="en" lang="ko">한국어로 보기</span></button>
+      </div>
+      <div class="copy ko">
+        <h3>음악을 발굴하고, 기획하고,<br>직접 만드는 손보경입니다.</h3>
+        <p>연세대학교에서 작곡을 전공하고 클래식부터 재즈, 전자음악까지 다양한 장르의 음악을 공부했습니다.</p>
+        <p>A&amp;R 신입 지원자로서 새로운 음악을 탐색하며 국내외 음악 트렌드를 살피고, 동시에 공연의 성격과 관객의 취향에 맞춰 곡을 선별하고 리믹스하는 DJ로도 활동 중입니다. Ableton Live를 활용해 작·편곡부터 사운드 디자인, 믹싱까지 직접 작업하고 있습니다.</p>
+        <p>제가 고른 음악으로 사람들이 하나가 되는 순간을 경험하며, 이제는 그런 음악을 만드는 일에 함께하고 싶어졌습니다. 작곡가의 시선과 DJ의 선곡 감각을 바탕으로 아티스트의 매력을 발견하고, 사람들의 기억에 오래도록 남을 음악을 기획하고자 합니다.</p>
+      </div>
+      <div class="copy en" lang="en">
+        <h3>I’m Bogyeong Son.<br>I discover, develop and make music.</h3>
+        <p>I studied composition at Yonsei University, exploring a range of genres from classical music and jazz to electronic music.</p>
+        <p>As I pursue my first role in A&amp;R, I seek out new music and follow trends in Korea and abroad. I also DJ, selecting and remixing tracks to suit each event and its audience. I use Ableton Live to compose and arrange music, design sounds and mix tracks.</p>
+        <p>Seeing people come together over a song I chose made me want to help create music that does the same. Drawing on a composer’s perspective and a DJ’s ear for the right song, I want to discover what makes each artist special and develop music that stays with listeners for years.</p>
+      </div>
+    </section>
+    <section id="resume">
+      <h2>Resume</h2>
+      <div class="resources">
+        <div class="files">
+          <a class="file" download target="_blank" rel="noopener" href="https://bogyeong-son.prime-lion-1228.chatgpt.site/assets/Bogyeong-Son-KR.pdf?v=36">
+            <svg class="icon" aria-hidden="true"><use href="#document"/></svg><span class="ko">국문 이력서</span><span class="en">Korean résumé</span><small>PDF</small>
+            <svg class="icon dl" aria-hidden="true"><use href="#download"/></svg>
+          </a>
+          <a class="file" download target="_blank" rel="noopener" href="https://bogyeong-son.prime-lion-1228.chatgpt.site/assets/Bogyeong-Son-EN.pdf?v=36">
+            <svg class="icon" aria-hidden="true"><use href="#document"/></svg><span class="ko">영문 이력서</span><span class="en">English résumé</span><small>PDF</small>
+            <svg class="icon dl" aria-hidden="true"><use href="#download"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+    <section id="skills" lang="en" aria-labelledby="skills-title">
+      <h2 id="skills-title">Skills</h2>
+      <div class="skill-list">
+        <ul class="software" role="list">
+          <li>
+            <img class="live-icon" src="https://bogyeong-son.prime-lion-1228.chatgpt.site/assets/ableton-live.webp" width="36" height="36" alt="">
+            <div>
+              <h3>Ableton Live 12</h3>
+              <p><span class="ko" lang="ko">MIDI 시퀀싱, 오디오 편집</span><span class="en">MIDI sequencing and audio editing</span></p>
+            </div>
+          </li>
+          <li>
+            <img src="https://bogyeong-son.prime-lion-1228.chatgpt.site/assets/sibelius.webp" width="36" height="36" alt="">
+            <div>
+              <h3>Sibelius</h3>
+              <p><span class="ko" lang="ko">악보 작성·편집, 오케스트레이션</span><span class="en">Score and part preparation</span></p>
+            </div>
+          </li>
+        </ul>
+        <dl class="disciplines">
+          <div><dt>Producing</dt><dd><span class="ko" lang="ko">작·편곡, 리믹스, 사운드 디자인, 믹싱</span><span class="en">Composition, arranging, remixing, sound design and mixing</span></dd></div>
+          <div><dt>Curation</dt><dd><span class="ko" lang="ko">국내외 신곡 모니터링, 공연과 관객에 맞춘 셋 구성</span><span class="en">Scouting new releases worldwide and tailoring DJ sets to each event and audience</span></dd></div>
+          <div><dt>English</dt><dd><span class="ko" lang="ko">커뮤니케이션 능통</span><span class="en">Fluent</span></dd></div>
+        </dl>
+      </div>
+    </section>
+    <section id="education">
+      <h2>Education</h2>
+      <div class="list">
+        <article>
+          <div class="line"><h3><span class="ko">연세대학교</span><span class="en">Yonsei University</span></h3><span class="date"><span class="ko">2019.03 입학 2027.02 졸업예정</span><span class="en">Mar 2019 – Feb 2027 (expected)</span></span></div>
+          <p class="role"><span class="ko">음악대학 작곡과 졸업예정</span><span class="en">College of Music · Composition</span></p>
+        </article>
+        <article>
+          <div class="line"><h3>UC Berkeley</h3><span class="date">2024.01 – 2024.06</span></div>
+          <p class="role"><span class="ko">교환학생 · 음악</span><span class="en">Exchange Student · Music</span></p>
+          <p class="note">Composition, Radical Listening, Jazz &amp; Improvisation</p>
+        </article>
+        <article>
+          <div class="line"><h3><span class="ko">부산예술고등학교</span><span class="en">Busan High School of Arts</span></h3><span class="date">2018.02</span></div>
+          <p class="role"><span class="ko">졸업</span><span class="en">Graduated</span></p>
+        </article>
+      </div>
+    </section>
+    <section id="experiences">
+      <h2>Experiences</h2>
+      <div class="list">
+        <article>
+          <div class="line"><h3>DJ</h3><span class="date"><span class="ko">2026.01 – 현재</span><span class="en">2026.01 – Present</span></span></div>
+          <p class="role"><span class="ko">베이스 음악 씬에서 활동 중</span><span class="en">Active in the bass music scene</span></p>
+        </article>
+        <article>
+          <div class="line"><h3>UC Berkeley Wind Ensemble</h3><span class="date">2024.05</span></div>
+          <p class="role"><span class="ko">〈Gold Rush〉 작곡</span><span class="en">Composer · Gold Rush</span></p>
+        </article>
+        <article>
+          <div class="line"><h3>Association of Korean Artists</h3><span class="date">2024.01</span></div>
+          <p class="role"><span class="ko">UC Berkeley 학생 동아리 · 프로듀서</span><span class="en">Producer · UC Berkeley student organization</span></p>
+        </article>
+        <article>
+          <div class="line"><h3><span class="ko">연세대학교 음악대학 가을음악제</span><span class="en">Yonsei College of Music Fall Festival</span></h3><span class="date">2022.09</span></div>
+          <p class="role"><span class="ko">창작곡 당선</span><span class="en">Original composition selected</span></p>
+        </article>
+        <article>
+          <div class="line"><h3><a href="?project=film" data-local><span class="ko">단편영화 〈톱니〉</span><span class="en">톱니 · Short Film</span></a></h3><span class="date">2022.08</span></div>
+          <p class="role"><span class="ko">음악감독</span><span class="en">Music Director</span></p>
+        </article>
+        <article>
+          <div class="line"><h3>APRU Quarantunes</h3><span class="date">2020.08</span></div>
+          <p class="role"><span class="ko">환태평양대학연합 공모전 Special Prize</span><span class="en">APRU Competition Special Prize</span></p>
+        </article>
+      </div>
+    </section>
+    <!-- collection:start -->
+    <section id="works">
+      <h2>Works &amp; <br>Projects</h2>
+      <div class="work-grid">
+          <a href="?project=hearts" class="feature" data-local>
+            <span class="book"><img src="https://bogyeong-son.prime-lion-1228.chatgpt.site/assets/decks/hearts/01.jpg?v=31" loading="lazy" decoding="async" width="1440" height="810" alt=""></span>
+            <div class="entry">
+              <div><h3>Hearts2Hearts</h3><p><span class="ko">차기 타이틀곡 기획안</span><span class="en" lang="en">Title track proposal</span></p></div>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg>
+            </div>
+          </a>
+          <a href="?project=lightsum" class="feature" data-local>
+            <span class="book"><img src="https://bogyeong-son.prime-lion-1228.chatgpt.site/assets/decks/lightsum/01.jpg" loading="lazy" decoding="async" width="1440" height="810" alt=""></span>
+            <div class="entry">
+              <div><h3>LIGHTSUM 《2P》</h3><p><span class="ko">싱글 앨범 기획안</span><span class="en" lang="en">Single album proposal</span></p></div>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg>
+            </div>
+          </a>
+          <a href="?project=pure-rave" class="feature" data-local>
+            <span class="book lineup-cover"><span class="art-frame" style="aspect-ratio:359/362"><img src="https://bogyeong-son.prime-lion-1228.chatgpt.site/assets/flyers/pure-rave.webp" alt="" loading="lazy" width="359" height="782" style="width:100.00000%;left:0.00000%;top:-48.06630%"></span></span>
+            <div class="entry">
+              <div><h3>PURE RAVE VER.6</h3><p><span class="ko">신인 DJ 공모전 〈WILDCARD〉 우승 · 오프닝 공연</span><span class="en" lang="en">WILDCARD DJ competition winner · Opening set</span></p><span class="date">2026.10.31</span></div>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg>
+            </div>
+          </a>
+          <a href="?project=dj" class="feature" data-local>
+            <span class="book"><img src="https://bogyeong-son.prime-lion-1228.chatgpt.site/assets/indeks-media.jpg" loading="lazy" decoding="async" width="1440" height="810" alt=""></span>
+            <div class="entry">
+              <div><h3>DJ Performance</h3><p><span class="ko">선곡 · 공연</span><span class="en" lang="en">Selection · Performance</span></p><span class="date"><span class="ko">2026.01 – 현재</span><span class="en" lang="en">2026.01 – Present</span></span></div>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg>
+            </div>
+          </a>
+          <a href="?project=remix" class="feature" data-local>
+            <span class="book remix-art"><span class="sleeve cover-3" aria-hidden="true"></span></span>
+            <div class="entry">
+              <div><h3>Remixes</h3><p><span class="ko">K-POP 리믹스</span><span class="en" lang="en">K-pop remixes</span></p></div>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg>
+            </div>
+          </a>
+          <a href="?project=gold-rush" class="feature" data-local>
+            <span class="book score-cover"><span class="art-frame" style="aspect-ratio:1472/828"><img src="https://bogyeong-son.prime-lion-1228.chatgpt.site/assets/decks/gold-rush/01.png" alt="" loading="lazy" width="1999" height="2828" style="width:135.80163%;left:-17.86685%;top:-38.88889%"></span></span>
+            <div class="entry">
+              <div><h3>Gold Rush for Wind Ensemble</h3><p><span class="ko">작곡 · 오케스트레이션</span><span class="en" lang="en">Composition · Orchestration</span></p><span class="date">2024.05</span></div>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg>
+            </div>
+          </a>
+          <a href="?project=film" class="feature" data-local>
+            <span class="book"><img src="https://bogyeong-son.prime-lion-1228.chatgpt.site/assets/topni-still.jpg" loading="lazy" decoding="async" width="1440" height="810" alt=""></span>
+            <div class="entry">
+              <div><h3><span class="ko">단편영화 〈톱니〉</span><span class="en" lang="en">톱니 · Short Film</span></h3><p><span class="ko">음악감독 · 영화음악</span><span class="en" lang="en">Music direction · Film score</span></p><span class="date">2022.08</span></div>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg>
+            </div>
+          </a>
+          <a href="?project=apru" class="feature" data-local>
+            <span class="book"><img src="https://bogyeong-son.prime-lion-1228.chatgpt.site/assets/apru-quarantunes.jpg" loading="lazy" decoding="async" width="1440" height="810" alt=""></span>
+            <div class="entry">
+              <div><h3>APRU Quarantunes</h3><p><span class="ko">작사·작곡 · 프로젝트 운영</span><span class="en" lang="en">Music and lyrics · Project coordination</span></p><span class="date">2020.08</span></div>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg>
+            </div>
+          </a>
+      </div>
+    </section>
+
+    <!-- collection:end -->
+  </div>
+</main>
+<footer><div class="wrap"><a href="#top" class="byline">Bogyeong Son</a><a class="mail-link" href="mailto:xenex1004@naver.com"><svg aria-hidden="true" class="icon"><use href="#mail"/></svg>xenex1004@naver.com</a></div></footer>
+<dialog id="email" aria-labelledby="contact-heading">
+  <div class="contact-head"><h2 id="contact-heading">Contact</h2><button class="close" aria-label="닫기" type="button" autofocus><svg class="icon"><use href="#close"/></svg></button></div>
+  <p>손보경 <span>Bogyeong Son</span></p>
+  <div class="address"><a href="mailto:xenex1004@naver.com">xenex1004@naver.com</a><button class="copy-mail" type="button" aria-label="이메일 주소 복사"><svg class="icon" aria-hidden="true"><use href="#copy"/></svg></button></div>
+  <span class="feedback" role="status" aria-live="polite"></span>
+  <a class="button primary" href="mailto:xenex1004@naver.com"><svg class="icon" aria-hidden="true"><use href="#mail"/></svg><span class="ko">메일 쓰기</span><span class="en">Write email</span></a>
+</dialog>
+</template>
+<template id="view-lightsum" data-title="LIGHTSUM 《2P》 · Bogyeong Son">
+  <main class="wrap">
+    <div class="page-nav"><a class="home-link" href="?home#works" data-local><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg>Works &amp; Projects</a>
+      <button class="translate" type="button"><span class="ko" lang="en">English version</span><span class="en" lang="ko">한국어로 보기</span></button></div>
+    <div class="page-core"><div class="proposal"><div class="project-heading">
+        <p class="eyebrow"><span class="ko">개인 기획안 · 앨범 기획 및 프로모션</span><span class="en" lang="en">Independent proposal · Album concept and promotion</span></p>
+        <h1>LIGHTSUM 《2P》</h1>
+        <p class="book-title"><span class="ko">싱글 앨범 기획안</span><span class="en" lang="en">Single album proposal</span></p>
+        <p class="lead"><span class="ko">〈짝!사랑〉의 ‘짝!’에서 반주를 한 박자 비운다. 그 자리를 팬들의 박수로 채운다.</span><span class="en" lang="en">On “jjak,” the backing track drops out for one beat. The fans fill the gap with a clap.</span></p>
+        <a class="textlink" target="_blank" rel="noopener noreferrer" href="https://bogyeong-son.prime-lion-1228.chatgpt.site/assets/decks/lightsum.pdf"><span class="ko">기획안 PDF 열기</span><span class="en" lang="en">Open PDF in Korean</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+
+      </div><div class="viewer" data-count="11" role="group" aria-label="LIGHTSUM 《2P》">
+      <div class="slides" tabindex="0">
+        <img src="https://bogyeong-son.prime-lion-1228.chatgpt.site/assets/decks/lightsum/01.jpg" width="1440" height="810" alt="01 · 표지" data-en="01 · Cover" loading="eager" decoding="async">
+        <img src="https://bogyeong-son.prime-lion-1228.chatgpt.site/assets/decks/lightsum/02.jpg" width="1440" height="810" alt="02 · 목차" data-en="02 · Contents" loading="lazy" decoding="async">
+        <img src="https://bogyeong-son.prime-lion-1228.chatgpt.site/assets/decks/lightsum/03.jpg" width="1440" height="810" alt="03 · 아티스트 분석" data-en="03 · Artist analysis" loading="lazy" decoding="async">
+        <img src="https://bogyeong-son.prime-lion-1228.chatgpt.site/assets/decks/lightsum/04.jpg" width="1440" height="810" alt="04 · 기획 배경" data-en="04 · Background" loading="lazy" decoding="async">
+        <img src="https://bogyeong-son.prime-lion-1228.chatgpt.site/assets/decks/lightsum/05.jpg" width="1440" height="810" alt="05 · 앨범 콘셉트" data-en="05 · Album concept" loading="lazy" decoding="async">
+        <img src="https://bogyeong-son.prime-lion-1228.chatgpt.site/assets/decks/lightsum/06.jpg" width="1440" height="810" alt="06 · 음악 기획" data-en="06 · Music direction" loading="lazy" decoding="async">
+        <img src="https://bogyeong-son.prime-lion-1228.chatgpt.site/assets/decks/lightsum/07.jpg" width="1440" height="810" alt="07 · 트랙 리스트" data-en="07 · Track list" loading="lazy" decoding="async">
+        <img src="https://bogyeong-son.prime-lion-1228.chatgpt.site/assets/decks/lightsum/08.jpg" width="1440" height="810" alt="08 · 비주얼 기획" data-en="08 · Visual direction" loading="lazy" decoding="async">
+        <img src="https://bogyeong-son.prime-lion-1228.chatgpt.site/assets/decks/lightsum/09.jpg" width="1440" height="810" alt="09 · 프로모션 전략" data-en="09 · Promotion" loading="lazy" decoding="async">
+        <img src="https://bogyeong-son.prime-lion-1228.chatgpt.site/assets/decks/lightsum/10.jpg" width="1440" height="810" alt="10 · 기대 효과" data-en="10 · Expected outcomes" loading="lazy" decoding="async">
+        <img src="https://bogyeong-son.prime-lion-1228.chatgpt.site/assets/decks/lightsum/11.jpg" width="1440" height="810" alt="11 · 마침" data-en="11 · Closing" loading="lazy" decoding="async">
+      </div>
+      <div class="deck-tools">
+        <div class="pages"><button type="button" class="prev-page" disabled><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg><span class="sr-only"><span class="ko">이전 장</span><span class="en" lang="en">Previous slide</span></span></button>
+      <span class="counter" aria-live="polite">01 / 11</span>
+      <button type="button" class="next-page"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg><span class="sr-only"><span class="ko">다음 장</span><span class="en" lang="en">Next slide</span></span></button></div>
+        <span class="slide-label"></span>
+        <button class="enlarge" type="button" aria-haspopup="dialog"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg><span class="ko">크게 보기</span><span class="en" lang="en">Enlarge</span></button>
+      </div>
+      <dialog class="lightbox" aria-label="LIGHTSUM 《2P》">
+        <div class="zoom-stage"><img alt="" width="1440" height="810"></div>
+        <div class="zoom-tools"><div class="pages"><button type="button" class="prev-page" disabled><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg><span class="sr-only"><span class="ko">이전 장</span><span class="en" lang="en">Previous slide</span></span></button>
+      <span class="counter" aria-live="polite">01 / 11</span>
+      <button type="button" class="next-page"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg><span class="sr-only"><span class="ko">다음 장</span><span class="en" lang="en">Next slide</span></span></button></div>
+        <button class="dismiss" type="button" autofocus><span class="ko">닫기</span><span class="en" lang="en">Close</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 5 14 14m0-14L5 19"/></svg></button></div>
+      </dialog>
+    </div></div><div class="liner"><div class="note-row"><h3><span class="ko">앨범 콘셉트</span><span class="en" lang="en">Album concept</span></h3><p><span class="ko">서로를 짝사랑하는 두 사람이 조금씩 박자를 맞춰 가는 이야기를 2인용 리듬게임으로 풀어냄. 라잇썸과 팬이 서로의 두 번째 플레이어가 되는 싱글 앨범 《2P (Player 2)》를 기획함.</span><span class="en" lang="en">Two players with a crush on each other gradually fall into rhythm. In this proposal for 2P (Player 2), LIGHTSUM and their fans become each other’s second player.</span></p></div>
+<div class="note-row"><h3><span class="ko">트랙 구성</span><span class="en" lang="en">Track list</span></h3><p><span class="ko">8비트 신스와 보컬 찹을 활용한 140~150 BPM의 타이틀곡 〈짝!사랑〉, 게임 속 추가 생명에 다시 고백할 용기를 빗댄 UK 개러지 수록곡 〈Extra Life〉, 타이틀곡 일본어 버전까지 총 3곡 제안.</span><span class="en" lang="en">The three-track proposal pairs a 140–150 BPM lead single built on 8-bit synths and vocal chops with “Extra Life,” a UK garage track about finding the courage to try again. A Japanese version of the single closes the release.</span></p></div>
+<div class="note-row"><h3><span class="ko">프로모션</span><span class="en" lang="en">Promotion</span></h3><p><span class="ko">멤버가 화면 한쪽을 비워 두고 팬이 ‘짝!’에 맞춰 손뼉을 마주치는 듀엣 챌린지 〈FIND YOUR 2P〉와 같은 박자를 활용한 웹 리듬게임을 제안함.</span><span class="en" lang="en">For “FIND YOUR 2P,” I proposed leaving half the frame open for a fan to clap in time with a member. A browser rhythm game uses the same beat.</span></p></div></div></div>
+    <div class="bottom-nav">
+      <a class="home-link" href="?home#works" data-local><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg><span class="ko">목록으로</span><span class="en" lang="en">Back to list</span></a>
+      <a href="?project=pure-rave" class="next-piece" data-local><span>PURE RAVE VER.6</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+    </div>
+  </main>
+  <footer><div class="wrap"><a href="?home" data-local class="byline">Bogyeong Son</a><a class="mail-link" href="mailto:xenex1004@naver.com"><svg aria-hidden="true" class="icon"><path d="M2.5 5h19v14h-19ZM3 5.5l9 7 9-7"/></svg>xenex1004@naver.com</a></div></footer>
+</template>
+<template id="view-pure-rave" data-title="PURE RAVE VER.6 · Bogyeong Son">
+  <main class="wrap">
+    <div class="page-nav"><a class="home-link" href="?home#works" data-local><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg>Works &amp; Projects</a>
+      <button class="translate" type="button"><span class="ko" lang="en">English version</span><span class="en" lang="ko">한국어로 보기</span></button></div>
+    <div class="page-core"><div class="proposal performance show-page"><div class="project-heading">
+        <p class="eyebrow"><span class="ko">오프닝 DJ</span><span class="en" lang="en">Opening DJ</span><span class="when">2026.10.31</span></p>
+        <h1>PURE RAVE VER.6</h1>
+
+        <p class="lead"><span class="ko">신인 DJ 공모전 〈WILDCARD〉 우승</span><span class="en" lang="en">Winner of WILDCARD, a competition for emerging DJs</span></p><p class="set-info"><span class="ko">성수 XIMXIM Bar</span><span class="en" lang="en">XIMXIM Bar, Seongsu</span><span>20:00 – 20:20</span></p>
+
+
+      </div><a class="set-video" href="https://www.youtube.com/watch?v=CP3qYeRMhxQ" target="_blank" rel="noopener noreferrer">
+    <span class="video-still" style="background-image:url('https://bogyeong-son.prime-lion-1228.chatgpt.site/assets/pure-rave/mixmix.jpg'),var(--cover)">
+      <span class="video-play" aria-hidden="true"></span>
+      <span class="video-duration">21:06</span>
+    </span>
+    <span class="video-credit"><span>MIXMIX TV · PURE RAVE VER.6</span><span class="textlink"><span class="ko">YouTube에서 보기</span><span class="en" lang="en">Watch on YouTube</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></span></span>
+  </a><div class="press-gallery">
+    <div>
+      <a class="press-open" href="https://bogyeong-son.prime-lion-1228.chatgpt.site/assets/pure-rave/poster.webp">
+        <img src="https://bogyeong-son.prime-lion-1228.chatgpt.site/assets/pure-rave/poster-sm.webp" width="408" height="507" alt="">
+        <span><span class="ko">공식 포스터</span><span class="en" lang="en">Artist poster</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></span>
+      </a>
+      <dialog class="press-view" aria-label="PURE RAVE VER.6">
+        <img data-src="https://bogyeong-son.prime-lion-1228.chatgpt.site/assets/pure-rave/poster.webp" width="1088" height="1352" alt="">
+        <div class="zoom-tools">
+          <a href="https://www.instagram.com/purerave.wip/p/De1Eq5VuCJh/" target="_blank" rel="noopener noreferrer">Instagram · @purerave.wip</a>
+          <button type="button" class="dismiss" autofocus><span class="ko">닫기</span><span class="en" lang="en">Close</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 5 14 14m0-14L5 19"/></svg></button>
+        </div>
+      </dialog>
+    </div>
+    <div>
+      <a class="press-open" href="https://bogyeong-son.prime-lion-1228.chatgpt.site/assets/pure-rave/timetable.webp">
+        <img src="https://bogyeong-son.prime-lion-1228.chatgpt.site/assets/pure-rave/timetable-sm.webp" width="408" height="507" alt="">
+        <span><span class="ko">타임테이블</span><span class="en" lang="en">Timetable</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></span>
+      </a>
+      <dialog class="press-view" aria-label="PURE RAVE VER.6">
+        <img data-src="https://bogyeong-son.prime-lion-1228.chatgpt.site/assets/pure-rave/timetable.webp" width="1088" height="1352" alt="">
+        <div class="zoom-tools">
+          <a href="https://www.instagram.com/purerave.wip/p/DfEfPmbOlqj/" target="_blank" rel="noopener noreferrer">Instagram · @purerave.wip</a>
+          <button type="button" class="dismiss" autofocus><span class="ko">닫기</span><span class="en" lang="en">Close</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 5 14 14m0-14L5 19"/></svg></button>
+        </div>
+      </dialog>
+    </div></div><div class="liner"><div class="note-row"><h3><span class="ko">오프닝 셋</span><span class="en" lang="en">Opening set</span></h3><p><span class="ko">템포가 다른 곡들을 연결해 20분간 오프닝 셋을 진행함. MIXMIX TV에서 공연 전체를 생중계함.</span><span class="en" lang="en">I opened the night with a 20-minute set that moved between tempos. MIXMIX TV streamed the full performance live.</span></p></div>
+<div class="note-row"><h3><span class="ko">선정 이유</span><span class="en" lang="en">Selection</span></h3><p><span class="ko">주최자 Pure 100%는 안정적인 DJ 셋과 SNS 성과를 선정 이유로 꼽음.</span><span class="en" lang="en">Organizer Pure 100% highlighted the consistency of the set and the response on social media.</span><a class="textlink" target="_blank" rel="noopener noreferrer" href="https://www.mixmix.tv/pure-rave-ver6-interview/#06-wildcard"><span class="ko">MIXMIX 인터뷰 읽기</span><span class="en" lang="en">Read the MIXMIX interview</span></a></p></div></div></div></div>
+    <div class="bottom-nav">
+      <a class="home-link" href="?home#works" data-local><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg><span class="ko">목록으로</span><span class="en" lang="en">Back to list</span></a>
+      <a href="?project=dj" class="next-piece" data-local><span>DJ Performance</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+    </div>
+  </main>
+  <footer><div class="wrap"><a href="?home" data-local class="byline">Bogyeong Son</a><a class="mail-link" href="mailto:xenex1004@naver.com"><svg aria-hidden="true" class="icon"><path d="M2.5 5h19v14h-19ZM3 5.5l9 7 9-7"/></svg>xenex1004@naver.com</a></div></footer>
+</template>
+<template id="view-remix" data-title="Remixes · Bogyeong Son">
+  <main class="wrap">
+    <div class="page-nav"><a class="home-link" href="?home#works" data-local><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg>Works &amp; Projects</a>
+      <button class="translate" type="button"><span class="ko" lang="en">English version</span><span class="en" lang="ko">한국어로 보기</span></button></div>
+    <div class="page-core"><div class="album-body"><span class="sleeve cover-3" aria-hidden="true"></span><div class="project-heading">
+        <p class="eyebrow">Ableton Live 12</p>
+        <h1>Remixes</h1>
+
+        <p class="lead"><span class="ko">K-POP 보컬과 전자음악을 조합해 DJ 셋에 맞춰 만든 리믹스</span><span class="en" lang="en">Remixes pairing K-pop vocals with electronic tracks for my DJ sets.</span></p>
+
+
+      </div></div></div>
+    <div class="bottom-nav">
+      <a class="home-link" href="?home#works" data-local><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg><span class="ko">목록으로</span><span class="en" lang="en">Back to list</span></a>
+      <a href="?project=gold-rush" class="next-piece" data-local><span>Gold Rush for Wind Ensemble</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+    </div>
+  </main>
+  <footer><div class="wrap"><a href="?home" data-local class="byline">Bogyeong Son</a><a class="mail-link" href="mailto:xenex1004@naver.com"><svg aria-hidden="true" class="icon"><path d="M2.5 5h19v14h-19ZM3 5.5l9 7 9-7"/></svg>xenex1004@naver.com</a></div></footer>
+</template>
+<script>(function(){
+  const project = new URL(location.href).searchParams.get('project');
+  const view = document.getElementById('view-'+project) || document.getElementById('view-index');
+  const home = view.id === 'view-index';
+  document.body.className = home ? 'portfolio' : 'detail';
+  document.title = view.dataset.title;
+  if (!home) document.querySelector('meta[name="theme-color"]').content = '#fcf8f4';
+  document.body.replaceChildren(view.content.cloneNode(true));
+  if (home) {
+const $ = (s) => document.querySelector(s);
+const modal = $('#email');
+const feedback = $('.feedback');
+const address = $('.address a');
+const copy = $('.copy-mail');
+let copiedTimer;
+
+function setLanguage(lang) {
+  const en = lang === 'en';
+  document.documentElement.lang = en ? 'en' : 'ko';
+  document.querySelectorAll("a[data-local]").forEach(a => {const url = new URL(a.href); if (en) url.searchParams.set("lang","en"); else url.searchParams.delete("lang"); a.href=url;});
+  $('#quick-cv').href = en ? 'https://bogyeong-son.prime-lion-1228.chatgpt.site/assets/Bogyeong-Son-EN.pdf?v=36' : 'https://bogyeong-son.prime-lion-1228.chatgpt.site/assets/Bogyeong-Son-KR.pdf?v=36';
+  $('#quick-cv').setAttribute('aria-label',en ? 'Download English résumé' : '국문 이력서 다운로드');
+  $('.close').setAttribute('aria-label',en ? 'Close' : '닫기');
+  copy.setAttribute('aria-label',en ? 'Copy email address' : '이메일 주소 복사');
+  document.title = en ? 'Bogyeong Son | A&R Portfolio' : '손보경 | A&R 포트폴리오';
+}
+const current = new URL(location.href);
+setLanguage(current.searchParams.get('lang') === 'en' ? 'en' : 'ko');
+$('.translate').addEventListener('click', () => {
+  const lang = document.documentElement.lang === 'ko' ? 'en' : 'ko';
+  setLanguage(lang);
+  const url = new URL(location.href);
+  if (lang === 'en') url.searchParams.set('lang', 'en');
+  else url.searchParams.delete('lang');
+  history.replaceState(null, '', url);
+});
+
+$('#contact').addEventListener('click',()=>{feedback.textContent = '';modal.showModal()});
+$('.close').addEventListener('click',()=>modal.close());
+modal.addEventListener('click',event=>{
+  if(event.target !== modal) return;
+  const r = modal.getBoundingClientRect();
+  if(event.clientX<r.left || event.clientX>r.right || event.clientY<r.top || event.clientY>r.bottom) modal.close();
+});
+copy.addEventListener('click',async()=>{
+  const en = document.documentElement.lang === 'en';
+  let done = false;
+  try{
+    await navigator.clipboard.writeText(address.textContent);
+    done = true;
+  } catch {
+    const range = document.createRange();
+    range.selectNodeContents(address);
+    const selection = window.getSelection();
+    selection.removeAllRanges();
+    selection.addRange(range);
+    try{ done=document.execCommand('copy'); }catch{}
+    if(done) selection.removeAllRanges();
+  }
+  feedback.textContent = done ? (en ? 'Email address copied.' : '이메일 주소를 복사했어요.') : (en ? 'Select and copy the email address.' : '이메일 주소를 선택해 복사해 주세요.');
+  clearTimeout(copiedTimer);
+  copiedTimer = setTimeout(()=>feedback.textContent='',3000);
+});
+
+// Draw the short rule once per heading.
+if ('IntersectionObserver' in window) {
+  const headings = new IntersectionObserver((entries, observer) => {
+    for (const entry of entries) {
+      if (!entry.isIntersecting) continue;
+      entry.target.classList.add('draw-line');
+      observer.unobserve(entry.target);
+    }
+  }, {rootMargin:'0px 0px 8px 0px'});
+  document.querySelectorAll('.body section h2').forEach(el => headings.observe(el));
+}
+
+// Keep the profile and résumé on a single, fixed black background.
+if (document.documentElement.dataset.palette === 'rose') {
+  const still = matchMedia('(prefers-reduced-motion: reduce)');
+  const cover = $('.hero');
+  const panels = [...document.querySelectorAll('.body > section:not(#about,#resume)')];
+  const smooth = value => {
+    const p = Math.min(1, Math.max(0, value));
+    return p * p * (3 - 2 * p);
+  };
+  let frame = 0;
+  function paintBackgrounds() {
+    frame = 0;
+    if (still.matches) return;
+    const vh = Math.max(1, innerHeight);
+    const hero = cover.getBoundingClientRect();
+    const levels = panels.map(panel => {
+      const {top, bottom} = panel.getBoundingClientRect();
+      return smooth(Math.min((vh * .74 - top) / (vh * .56), (bottom - vh * .06) / (vh * .39)));
+    });
+    const veil = (.48 * smooth(-hero.top / (hero.height * .65))).toFixed(3);
+    if (cover.style.getPropertyValue('--veil') !== veil) cover.style.setProperty('--veil', veil);
+    panels.forEach((panel, i) => {
+      const level = (levels[i] * 100).toFixed(1) + '%';
+      if (panel.style.getPropertyValue('--light-level') !== level) panel.style.setProperty('--light-level', level);
+    });
+  }
+  function scheduleLight() {
+    if (!frame && !still.matches) frame = requestAnimationFrame(paintBackgrounds);
+  }
+  window.addEventListener('scroll', scheduleLight, {passive:true});
+  window.addEventListener('resize', scheduleLight);
+  window.addEventListener('pageshow', scheduleLight);
+  still.addEventListener('change', scheduleLight);
+  if ('ResizeObserver' in window) {
+    const sizes = new ResizeObserver(scheduleLight);
+    [cover, $('.body'), ...panels].forEach(el => sizes.observe(el));
+  }
+  scheduleLight();
+}
+
+(() => {
+  'use strict';
+  const tau = 2 * Math.PI;
+  const turnsPerCover = .75;
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)');
+  const still = document.querySelectorAll('.hero').length > 1;
+
+  // Fixed unit ring for the two faces and sidewalls.
+  const steps = 192, half = steps / 2, hub = .129;
+  const unit = Array.from({length:steps+1},(_,i)=>{
+    const t=tau*i/steps;
+    return [Math.cos(t),Math.sin(t)];
+  });
+
+  // Read the reflectance colours from the same swatches that style the page.
+  function material(target) {
+    const style = getComputedStyle(target);
+    const palette = target.closest('[data-palette]')?.dataset.palette;
+    const [dark,body,flash,glow,light] = ['shade','body','flare','glow','light'].map(
+      key => style.getPropertyValue('--disc-' + key).trim()
+    );
+    if (!dark) return null;
+    const bands = {
+      volt: [body,dark,body,light,body,flash,light,body,dark,body,light,body,flash,body,dark,body],
+      rose: [body,dark,flash,light,body,dark,flash,body,light,flash,dark,body,light,flash,dark,body],
+      prism:[body,dark,glow,light,body,flash,light,glow,dark,body,flash,light,body,glow,dark,body]
+    };
+    return { dark,body,flash,light,bands:bands[palette] };
+  }
+
+  // Rectify the tilted artwork once to make a round texture for both faces.
+  // The clear hub on the original has a slightly different optical centre.
+  function master(source, size) {
+    const tex = document.createElement('canvas');
+    tex.width = tex.height = size;
+    const g = tex.getContext('2d');
+    g.imageSmoothingQuality = 'high';
+    const R = size/2;
+    g.translate(R,R);
+    g.scale(R,R);
+    g.fillStyle = '#c4cedd';
+    g.fillRect(-1,-1,2,2);
+    function place(cx,cy) {
+      g.save();
+      g.scale(1/.998,1/.804);
+      g.rotate(.4695);
+      g.drawImage(source,-2*cx,-2*cy,2,2);
+      g.restore();
+    }
+    place(.5007,.5163);
+    g.save();
+    g.beginPath();
+    g.arc(0,0,.39,0,tau);
+    g.clip();
+    place(.47865,.48985);
+    g.restore();
+    return tex;
+  }
+
+  // Both sides use one holographic film, including the same groove highlights.
+  function coating(tex, mat) {
+    if (!mat) return tex;
+    const size = tex.width;
+    const face = document.createElement('canvas');
+    face.width = face.height = size;
+    const g = face.getContext('2d');
+    const R = size*.5;
+    const shine = g.createConicGradient(-.54,R,R);
+    const places = [0,.061,.125,.17,.198,.247,.278,.353,.431,.506,.58,.65,.718,.844,.907,1];
+    mat.bands.forEach((color,i)=>shine.addColorStop(places[i],color));
+    g.fillStyle = shine;
+    g.fillRect(0,0,size,size);
+    // Leave the clear inner spindle nearly neutral.
+    const ring = g.createRadialGradient(R,R,0,R,R,R);
+    ring.addColorStop(0,mat.light);
+    ring.addColorStop(.259,'#ffffffc0');
+    ring.addColorStop(.315,mat.body+'38');
+    ring.addColorStop(.34,mat.dark+'00');
+    ring.addColorStop(.94,mat.body+'00');
+    ring.addColorStop(1,mat.light+'44');
+    g.fillStyle = ring;
+    g.fillRect(0,0,size,size);
+    g.globalCompositeOperation = 'luminosity';
+    g.globalAlpha = .52;
+    g.drawImage(tex,0,0);
+    g.globalCompositeOperation = 'hard-light';
+    g.globalAlpha = .38;
+    g.drawImage(face,0,0);
+    if ('filter' in g) {
+      // Pick up only the white specular streaks of the original metal.
+      g.globalCompositeOperation = 'screen';
+      g.globalAlpha = .58;
+      g.filter = 'grayscale(1) brightness(.56) contrast(10)';
+      g.drawImage(tex,0,0);
+      g.filter = 'none';
+    }
+    g.globalAlpha = 1;
+    g.globalCompositeOperation = 'source-over';
+    return face;
+  }
+
+  // Orthographic projection of an extruded annulus. Columns u and v follow
+  // the disc, n points along its normal. Yaw is around the world vertical.
+  function renderer(canvas, source, mat) {
+    const g = canvas.getContext('2d');
+    if (!g) return null;
+    const size = Math.max(2,Math.min(1254,Math.round(canvas.clientWidth*Math.max(2,devicePixelRatio))));
+    canvas.width = canvas.height = size;
+    g.imageSmoothingQuality = 'high';
+    const tex = master(source,size);
+    const face = coating(tex,mat);
+    const R = size*.492;
+    const cx = size/2, cy = size*.515;
+    const silver = mat?.light || '#d1e2f7';
+    const edge = g.createLinearGradient(0,0,0,size);
+    const bands = [silver,mat?.body || '#718ab1','#fff',silver,mat?.dark || '#576684',mat?.flash || '#accef2','#fff',mat?.body||'#98bbdd',silver];
+    bands.forEach((color,i)=>edge.addColorStop(i/(bands.length-1),color));
+    const grazing = 4 / Math.max(1,canvas.clientWidth);
+    return function render(angle) {
+      const c = Math.cos(angle), s = Math.sin(angle);
+      const ux=.858065*c, uy=-.513541;
+      const vx=.414942*c-.589224*s, vy=.693316;
+      const nx=-.3026*c-.80799*s, ny=-.50559;
+      const facing=ux*vy-uy*vx;
+      const side=Math.sign(facing) || 1;
+      const dx=nx*.0105*side, dy=ny*.0105*side;
+      const width=Math.abs(facing);
+      g.resetTransform();
+      g.clearRect(0,0,size,size);
+      // Sweep the two circular edges through the thickness. Projecting the
+      // cylinder separately keeps a solid rim even when the face vanishes.
+      const path = new Path2D();
+      function ring(radius) {
+        for (let i=0;i<=steps;i++) {
+          const x=radius*unit[i][0], y=radius*unit[i][1];
+          const px = cx + (ux*x+vx*y-dx)*R, py = cy + (uy*x+vy*y-dy)*R;
+          if (i===0) path.moveTo(px,py); else path.lineTo(px,py);
+        }
+        path.closePath();
+      }
+      ring(1);
+      ring(hub);
+      g.fillStyle = edge;
+      g.fill(path,'evenodd');
+      // Sidewall spans the half circumference facing the viewer.
+      const start = Math.atan2(vx*dy-vy*dx,ux*dy-uy*dx) + (side < 0 ? Math.PI : 0);
+      const ct=Math.cos(start),st=Math.sin(start);
+      function wall(radius,inside) {
+        g.beginPath();
+        const sign = inside ? radius : -radius;
+        for (let k=0;k<2;k++) {
+          const f = k ? 1 : -1;
+          for (let i=0;i<=half;i++){
+            const [u,v]=unit[k ? half-i : i];
+            const x=sign*(ct*u-st*v), y=sign*(st*u+ct*v);
+            g.lineTo(cx+(ux*x+vx*y+f*dx)*R,cy+(uy*x+vy*y+f*dy)*R);
+          }
+        }
+        g.closePath();
+        g.fill();
+      }
+      wall(1,false);
+      wall(hub,true);
+      if (width < .001) return;
+      g.save();
+      g.setTransform(ux*R,uy*R,vx*R,vy*R,cx+dx*R,cy+dy*R);
+      g.beginPath();
+      g.arc(0,0,1,0,tau);
+      g.moveTo(hub,0);
+      g.arc(0,0,hub,0,tau);
+      g.clip('evenodd');
+      const visibility = Math.min(1,width/grazing);
+      g.globalAlpha = visibility;
+      g.drawImage(face,-1,-1,2,2);
+      // A small moving band of reflected light, confined to the surface.
+      if (Math.abs(s)>.001) {
+        const glint = g.createLinearGradient(-c,-s,c,s);
+        glint.addColorStop(0,'#ffffff00');
+        glint.addColorStop(.39,'#ffffff00');
+        glint.addColorStop(.475,silver);
+        glint.addColorStop(.512,'#fff');
+        glint.addColorStop(.61,'#ffffff00');
+        glint.addColorStop(1,'#ffffff00');
+        g.globalCompositeOperation='screen';
+        g.globalAlpha = visibility*Math.abs(s)*.4;
+        g.fillStyle=glint;
+        g.fillRect(-1,-1,2,2);
+      }
+      g.restore();
+    };
+  }
+
+  function mount(hero) {
+    const platter = hero.querySelector('.platter');
+    const source = platter.querySelector('.disc');
+    const canvas = platter.querySelector('canvas');
+    const shadow = hero.querySelector('.orb-shadow');
+    let draw = null, frame = 0, last = -1, height = 0, width = 0;
+    // Ease mouse-wheel steps without changing native scrolling or the final pose.
+    // Exponential damping follows the same curve at 60 Hz and 120 Hz.
+    let pose = null, previousTime = 0;
+    function paint(time) {
+      frame=0;
+      const staticView = still || reduce.matches;
+      const target = staticView ? 0 : Math.min(1,Math.max(0,scrollY/height));
+      if (pose === null || staticView || scrollY >= height || document.hidden) pose=target;
+      const elapsed = previousTime ? Math.min(48,time-previousTime) : 16;
+      pose += (target-pose) * -Math.expm1(-elapsed / 62);
+      if (Math.abs(target-pose) < .00027) {
+        pose=target;
+        previousTime=0;
+      } else {
+        previousTime=time;
+        schedule();
+      }
+      if (pose===last) return;
+      last=pose;
+      const angle=pose*tau*turnsPerCover;
+      shadow.style.transform = 'scaleX(' + (.3 + .85*Math.abs(.808*Math.cos(angle)-.303*Math.sin(angle))) + ')';
+      if (draw) {
+        draw(angle);
+        platter.classList.add('ready');
+      } else {
+        platter.style.setProperty('--yaw',-angle+'rad');
+      }
+    }
+    function schedule() {
+      if (!frame) frame=requestAnimationFrame(paint);
+    }
+    function prepare() {
+      height=Math.max(1,hero.offsetHeight);
+      if (source.complete && source.naturalWidth && (!draw || width!==canvas.clientWidth)) {
+        width=canvas.clientWidth;
+        try { draw=renderer(canvas,source,material(hero)); }
+        catch { draw=null; platter.classList.remove('ready'); }
+      }
+      last=-1;
+      schedule();
+    }
+    function listen() {
+      pose=null;
+      previousTime=0;
+      window.removeEventListener('scroll',schedule);
+      if (!still && !reduce.matches) window.addEventListener('scroll',schedule,{passive:true});
+      prepare();
+    }
+    if ('ResizeObserver' in window) {
+      const observer = new ResizeObserver(prepare);
+      observer.observe(hero);
+      observer.observe(platter);
+    } else window.addEventListener('resize',prepare);
+    source.addEventListener('load',prepare,{once:true});
+    if (!still) {
+      reduce.addEventListener('change',listen);
+      window.addEventListener('pageshow',prepare);
+    }
+    listen();
+  }
+  document.querySelectorAll('.hero').forEach(mount);
+})();
+
+  } else {
+const one=selector=>document.querySelector(selector);
+const all=selector=>Array.from(document.querySelectorAll(selector));
+const viewer=one('.viewer');
+const images=all('.slides img');
+const original=images.map(img=>img.alt);
+let active=Number(viewer?.dataset.start||1)-1;
+
+function language(en){
+  document.documentElement.lang=en?'en':'ko';
+  all('[data-local]').forEach(a=>{
+    const url=new URL(a.href);
+    if(en) url.searchParams.set('lang','en');
+    else url.searchParams.delete('lang');
+    a.href=url;
+  });
+  images.forEach((img,i)=>{img.alt=en?img.dataset.en:original[i]});
+  if(viewer) refresh(active);
+}
+function refresh(n) {
+  active=n;
+  const image=images[n];
+  const count=String(n+1).padStart(2,'0')+' / '+images.length;
+  all('.counter').forEach(counter=>counter.textContent=count);
+  one('.slide-label').textContent=image.alt.slice(5);
+  all('.prev-page').forEach(b=>b.disabled=n===0);
+  all('.next-page').forEach(b=>b.disabled=n===images.length-1);
+  if(one('.lightbox').open){
+    const large=one('.zoom-stage img');
+    large.src=image.src;
+    large.alt=image.alt;
+  }
+}
+
+language(new URL(location.href).searchParams.get('lang')==='en');
+one('.translate').addEventListener('click',()=>{
+  const en=document.documentElement.lang!=='en';
+  language(en);
+  const url=new URL(location.href);
+  if(en) url.searchParams.set('lang','en');
+  else url.searchParams.delete('lang');
+  history.replaceState(null,'',url);
+});
+
+for (const opener of all('.press-open, .flyer-open')) {
+  const dialog=opener.nextElementSibling;
+  const image=dialog.querySelector('img');
+  opener.setAttribute('aria-haspopup','dialog');
+  opener.addEventListener('click',e=>{
+    if(e.metaKey||e.ctrlKey||e.altKey||e.shiftKey)return;
+    e.preventDefault();
+    if(image?.dataset.src){
+      image.alt=opener.innerText.trim();
+      image.src=image.dataset.src;
+    }
+    dialog.showModal();
+  });
+  dialog.querySelector('.dismiss').addEventListener('click',()=>dialog.close());
+  dialog.addEventListener('click',e=>{if(e.target===dialog)dialog.close()});
+}
+
+if(viewer){
+  const slides=one('.slides');
+  const dialog=one('.lightbox');
+  const stage=one('.zoom-stage');
+  const zoom=one('.page-zoom');
+  const setZoom=(on)=>{
+    zoom?.setAttribute('aria-pressed',String(on));
+    stage.classList.toggle('magnified',on);
+    stage.scrollTo(0,0);
+  };
+  zoom?.addEventListener('click',()=>setZoom(!stage.classList.contains('magnified')));
+  const move=(delta)=>{
+    const n=Math.max(0,Math.min(images.length-1,active+delta));
+    slides.scrollLeft=n*slides.clientWidth;
+    if(n!==active)stage.scrollTo(0,0);
+    refresh(n);
+  };
+  if(active)move(0);
+  all('.prev-page').forEach(btn=>btn.addEventListener('click',()=>move(-1)));
+  all('.next-page').forEach(btn=>btn.addEventListener('click',()=>move(1)));
+  slides.addEventListener('scroll',()=>{
+    if(dialog.open||slides.clientWidth===0)return;
+    const n=Math.max(0,Math.min(images.length-1,Math.round(slides.scrollLeft/slides.clientWidth)));
+    if(n!==active) refresh(n);
+  },{passive:true});
+  document.addEventListener('keydown',e=>{
+    if(e.altKey||e.ctrlKey||e.metaKey||e.shiftKey)return;
+    if(['ArrowRight','ArrowLeft'].includes(e.key)){
+      e.preventDefault();
+      move(e.key==='ArrowRight'?1:-1);
+    }
+  });
+  one('.enlarge').addEventListener('click',()=>{
+    dialog.showModal();
+    refresh(active);
+  });
+  one('.dismiss').addEventListener('click',()=>dialog.close());
+  dialog.addEventListener('click',e=>{if(e.target===dialog)dialog.close()});
+  dialog.addEventListener('close',()=>{setZoom(false);move(0)});
+  let start;
+  stage.addEventListener('touchstart',e=>{start=e.touches.length===1?e.touches[0]:null},{passive:true});
+  stage.addEventListener('touchend',e=>{
+    if(!start||window.visualViewport?.scale>1||stage.classList.contains('magnified'))return;
+    const dx=e.changedTouches[0].clientX-start.clientX,dy=e.changedTouches[0].clientY-start.clientY;
+    if(Math.abs(dx)>42 && Math.abs(dx)>Math.abs(dy)*1.5)move(dx<0?1:-1);
+  },{passive:true});
+  new ResizeObserver(()=>move(0)).observe(slides);
+}
+
+  }
+  if (location.hash) requestAnimationFrame(() => {
+    const target=document.getElementById(location.hash.slice(1));
+    if(target)target.scrollIntoView({behavior:'instant'});
+  });
+})();</script>
+</body>
+</html>
